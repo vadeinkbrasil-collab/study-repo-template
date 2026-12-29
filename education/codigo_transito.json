@@ -1,0 +1,307 @@
+{
+  "schema_version": 1,
+  "norm_id": "br:ctb:1997",
+  "version": 1,
+  "articles": {
+    "1": {
+      "summary": "O art. 1º delimita o alcance do CTB às vias terrestres abertas à circulação, define o conceito de trânsito e consagra a responsabilidade objetiva dos órgãos do Sistema Nacional de Trânsito.",
+      "points": [
+        {
+          "title": "Abrangência e Conceito (§ 1º)",
+          "text": "Trânsito é a utilização das vias por pessoas, veículos e animais (isolados ou em grupos) para circulação, parada, estacionamento e operação de carga ou descarga."
+        },
+        {
+          "title": "Responsabilidade Objetiva dos Órgãos (§ 3º)",
+          "text": "Os órgãos e entidades do Sistema Nacional de Trânsito respondem OBJETIVAMENTE, no âmbito de suas competências, por danos causados aos cidadãos por ação, omissão ou erro na execução e manutenção de programas, projetos e serviços."
+        },
+        {
+          "title": "Pegadinha de Prova",
+          "text": "Atenção ao § 2º: o trânsito em condições seguras é um DIREITO de todos e DEVER dos órgãos componentes do SNT (e não apenas dever do motorista)."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Buraco sem sinalização em rodovia municipal",
+          "scenario": "Motociclista sofre acidente por cratera aberta na via urbana sem sinalização de advertência.",
+          "application": "Pelo art. 1º, § 3º do CTB, o órgão municipal competente responde objetivamente pela omissão na manutenção e sinalização da via."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Qual o tipo de responsabilidade civil dos órgãos do Sistema Nacional de Trânsito prevista no art. 1º, § 3º do CTB?",
+          "answer": "Responsabilidade objetiva (independentemente de culpa) pelos danos causados por ação, omissão ou erro na execução e manutenção de seus serviços."
+        }
+      ]
+    },
+    "29": {
+      "summary": "O art. 29 estabelece as normas gerais de circulação e conduta, incluindo circulação à direita, preferência em cruzamentos não sinalizados e ordem de prioridade de veículos maiores sobre menores.",
+      "points": [
+        {
+          "title": "Preferência em Cruzamento Não Sinalizado (Inc. III)",
+          "text": "1º) Fluxo proveniente de rodovia; 2º) Quem circula por rotatória; 3º) Nos demais casos, o que vier pela DIREITA do condutor."
+        },
+        {
+          "title": "Prioridade de Urgência e Trânsito Livre (Inc. VII)",
+          "text": "Ambulâncias, bombeiros, polícia, fiscalização/operação de trânsito e batedores têm livre circulação, parada e estacionamento quando em serviço de urgência e devidamente identificados por alarme sonoro E iluminação intermitente."
+        },
+        {
+          "title": "Ordem de Responsabilidade pela Segurança (§ 2º)",
+          "text": "Veículos de maior porte são sempre responsáveis pela segurança dos menores; os motorizados pelos não motorizados; e todos pela incolumidade dos pedestres."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Cruzamento sem placa nem semáforo entre dois carros",
+          "scenario": "Dois automóveis chegam simultaneamente a um cruzamento urbano sem sinalização nem rotatória.",
+          "application": "Pelo art. 29, III, 'c', a preferência de passagem é do veículo que vier pela DIREITA do condutor."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Em cruzamento não sinalizado, quando não houver rodovia nem rotatória, de quem é a preferência?",
+          "answer": "Do veículo que vier pela direita do condutor (art. 29, III, 'c' do CTB)."
+        }
+      ]
+    },
+    "61": {
+      "summary": "O art. 61 fixa os limites máximos de velocidade aplicáveis onde não existir sinalização regulamentadora nas vias urbanas e nas rodovias e estradas rurais.",
+      "points": [
+        {
+          "title": "Vias Urbanas Sem Sinalização (§ 1º, I)",
+          "text": "Trânsito rápido: 80 km/h; Arterial: 60 km/h; Coletora: 40 km/h; Local: 30 km/h."
+        },
+        {
+          "title": "Vias Rurais Sem Sinalização (§ 1º, II)",
+          "text": "Rodovia pista dupla: 110 km/h (automóveis, camionetas, caminhonetes e motocicletas — Lei 14.440/2022) e 90 km/h (demais veículos). Pista simples: 100 km/h (leves/motos) e 90 km/h (demais). Estrada (não pavimentada): 60 km/h."
+        },
+        {
+          "title": "Velocidade Mínima (Art. 62)",
+          "text": "Não poderá ser inferior à METADE da velocidade máxima estabelecida para a via (respeitadas as condições operacionais)."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Limite em estrada de terra (não pavimentada)",
+          "scenario": "Motorista dirige a 75 km/h em estrada rural de terra sem placas de velocidade.",
+          "application": "Infração de velocidade: pelo art. 61, § 1º, II, 'b' / estrada, o limite máximo em estrada rural sem pavimentação é de 60 km/h."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Qual a velocidade máxima padrão em via urbana coletora e em via local sem sinalização?",
+          "answer": "40 km/h na via coletora e 30 km/h na via local (art. 61, § 1º, I, 'c' e 'd')."
+        }
+      ]
+    },
+    "165": {
+      "summary": "O art. 165 tipifica a infração administrativa gravíssima de dirigir sob influência de álcool ou substância psicoativa, punida com multa multiplicada por 10 e suspensão da CNH por 12 meses.",
+      "points": [
+        {
+          "title": "Natureza e Penalidades",
+          "text": "Infração gravíssima; multa (10 vezes) + suspensão do direito de dirigir por 12 meses; medida administrativa: recolhimento da CNH e retenção do veículo até apresentação de condutor habilitado."
+        },
+        {
+          "title": "Recusa ao Bafômetro (Art. 165-A)",
+          "text": "Recusar-se a realizar teste, exame clínico ou perícia gera EXATAMENTE a mesma penalidade administrativa (gravíssima, multa 10x, suspensão 12 meses)."
+        },
+        {
+          "title": "Pegadinha de Prova (Infração x Crime do Art. 306)",
+          "text": "Na esfera ADMINISTRATIVA (art. 165), vale a tolerância ZERO (qualquer concentração sujeita à multa, observada margem técnica do etilômetro). Já o CRIME (art. 306) exige alteração da capacidade psicomotora ou >= 0,3 mg/L de ar."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Bafômetro aponta 0,15 mg/L de ar alveolar",
+          "scenario": "Condutor sopra o etilômetro e registra 0,15 mg/L (abaixo do patamar criminal de 0,30 mg/L).",
+          "application": "Não configura o crime do art. 306 apenas pelo índice, mas configura a infração administrativa gravíssima do art. 165 (multa 10x + suspensão 12 meses)."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Qual o período de suspensão do direito de dirigir aplicado pela infração do art. 165 do CTB?",
+          "answer": "12 meses (além de multa multiplicada por 10 vezes; e na reincidência em 12 meses, a multa é aplicada em dobro)."
+        }
+      ]
+    },
+    "218": {
+      "summary": "O art. 218 escalona a gravidade e a penalidade do excesso de velocidade em três faixas percentuais acima do limite da via (até 20%, de 20% a 50%, e acima de 50%).",
+      "points": [
+        {
+          "title": "Faixa I (Até 20% acima)",
+          "text": "Infração MÉDIA (4 pontos) e penalidade de multa simples."
+        },
+        {
+          "title": "Faixa II (Mais de 20% até 50% acima)",
+          "text": "Infração GRAVE (5 pontos) e penalidade de multa."
+        },
+        {
+          "title": "Faixa III (Acima de 50% da máxima)",
+          "text": "Infração GRAVÍSSIMA (7 pontos), multa multiplicada por 3 e suspensão imediata do direito de dirigir (penalidade específica que independe da contagem de pontos)."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Via de 60 km/h com velocidade considerada de 95 km/h",
+          "scenario": "Motorista passa a 95 km/h em avenida cujo limite regulamentado é 60 km/h (mais de 50% acima, pois 60 + 30 = 90 km/h).",
+          "application": "Enquadra-se no art. 218, III: infração gravíssima com multa (3x) e processo direto de suspensão da CNH."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Transitar a 15% acima da velocidade máxima permitida configura qual natureza de infração?",
+          "answer": "Infração média (faixa de até 20% acima da máxima — art. 218, I do CTB)."
+        }
+      ]
+    },
+    "256": {
+      "summary": "O art. 256 enumera taxativamente as penalidades administrativas de trânsito aplicáveis pela autoridade competente (advertência, multa, suspensão, cassação e curso de reciclagem).",
+      "points": [
+        {
+          "title": "Penalidades Vigentes",
+          "text": "I - Advertência por escrito; II - Multa; III - Suspensão do direito de dirigir; V - Cassação da CNH; VI - Cassação da PPD; VII - Frequência obrigatória em curso de reciclagem."
+        },
+        {
+          "title": "Advertência por Escrito Obrigatória (Art. 267 — Lei 14.071/2020)",
+          "text": "Deverá ser imposta a advertência por escrito à infração leve ou média quando o infrator não tiver cometido nenhuma outra infração nos últimos 12 meses."
+        },
+        {
+          "title": "Pegadinha de Prova (Penalidade x Medida Administrativa)",
+          "text": "Retenção do veículo, remoção ao pátio e recolhimento da CNH/CRLV são MEDIDAS ADMINISTRATIVAS (art. 269 — começam com 'R'), e NÃO penalidades do art. 256!"
+        }
+      ],
+      "examples": [
+        {
+          "title": "Primeira multa média em 12 meses",
+          "scenario": "Condutor sem nenhuma infração no último ano comete infração de natureza média.",
+          "application": "Pelo art. 256, I c/c art. 267 (redação atual), a autoridade DEVE converter a multa em advertência por escrito."
+        }
+      ],
+      "questions": [
+        {
+          "question": "A remoção do veículo ao depósito (guincho) é uma penalidade do art. 256 do CTB?",
+          "answer": "Não. Remoção, retenção e recolhimento de documento são medidas administrativas (art. 269), não penalidades."
+        }
+      ]
+    },
+    "259": {
+      "summary": "O art. 259 fixa a pontuação atribuída a cada categoria de infração (7, 5, 4 e 3 pontos) e disciplina as infrações específicas que não somam pontos na CNH.",
+      "points": [
+        {
+          "title": "Tabela de Pontos",
+          "text": "Gravíssima: 7 pontos; Grave: 5 pontos; Média: 4 pontos; Leve: 3 pontos."
+        },
+        {
+          "title": "Não Computam Pontos (§ 4º — Lei 14.071/2020)",
+          "text": "Não computam pontos infrações previstas no art. 261, § 1º (que já preveem suspensão autônoma direta), além das infrações de responsabilidade do proprietário sem risco à segurança listadas nos §§ 4º e 5º (ex.: placa ilegível/documentação pelo proprietário)."
+        },
+        {
+          "title": "Prazo de Validade dos Pontos",
+          "text": "Os pontos permanecem ativos no prontuário para fins de soma pelo período de 12 meses."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Soma de 1 gravíssima e 2 graves no ano",
+          "scenario": "Motorista comete uma infração gravíssima (7 pts) e duas graves (5 + 5 pts) em 6 meses.",
+          "application": "Pelo art. 259, soma 17 pontos no prontuário (abaixo do limite de 30 pontos previsto no art. 261, I, 'b')."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Quantos pontos são computados para infrações gravíssima, grave, média e leve no art. 259?",
+          "answer": "Respectivamente: 7, 5, 4 e 3 pontos."
+        }
+      ]
+    },
+    "261": {
+      "summary": "O art. 261 regula a suspensão do direito de dirigir por pontuação escalonada (20, 30 ou 40 pontos em 12 meses) ou por infração mandatória específica.",
+      "points": [
+        {
+          "title": "Escala de Pontos em 12 Meses (Lei 14.071/2020)",
+          "text": "20 pontos: se constarem 2 ou mais gravíssimas; 30 pontos: se constar 1 gravíssima; 40 pontos: se NÃO constar nenhuma gravíssima."
+        },
+        {
+          "title": "Motorista Profissional (EAR — § 5º)",
+          "text": "Para quem exerce atividade remunerada ao veículo (EAR na CNH), o limite para suspensão por pontuação é sempre de 40 pontos em 12 meses, independentemente da gravidade das infrações."
+        },
+        {
+          "title": "Prazos de Suspensão (§ 1º)",
+          "text": "Por pontuação: de 6 meses a 1 ano (e de 8 meses a 2 anos na reincidência em 12 meses). Por infração autônoma (sem prazo próprio): de 2 a 8 meses."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Motorista comum com 1 gravíssima e 28 pontos",
+          "scenario": "Condutor sem EAR acumula 28 pontos em 12 meses contendo apenas 1 infração gravíssima.",
+          "application": "Não sofre suspensão por pontos: tendo apenas 1 gravíssima, o teto do art. 261, I, 'b' é de 30 pontos."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Qual o teto de pontuação para suspensão da CNH de um motorista que possui observação de Atividade Remunerada (EAR)?",
+          "answer": "40 pontos em 12 meses, independentemente da quantidade de infrações gravíssimas no prontuário (art. 261, § 5º do CTB)."
+        }
+      ]
+    },
+    "302": {
+      "summary": "O art. 302 tipifica o homicídio culposo na direção de veículo automotor (detenção de 2 a 4 anos e suspensão da habilitação), prevendo forma qualificada pela embriaguez (§ 3º).",
+      "points": [
+        {
+          "title": "Pena Base e Causas de Aumento (§ 1º)",
+          "text": "Pena base: detenção de 2 a 4 anos + suspensão/proibição de dirigir. Aumenta de 1/3 à metade se: sem CNH/PPD; em faixa de pedestres ou calçada; deixar de prestar socorro; no exercício de transporte de passageiros/carga."
+        },
+        {
+          "title": "Forma Qualificada por Álcool/Drogas (§ 3º)",
+          "text": "Se o agente conduzia com capacidade psicomotora alterada por álcool ou substância psicoativa: RECLUSÃO de 5 a 8 anos + suspensão/proibição (não cabe fiança pelo delegado)."
+        },
+        {
+          "title": "Pegadinha de Prova",
+          "text": "O aumento de 1/3 à metade por deixar de prestar socorro não se aplica se a morte foi instantânea ou se terceiros já estavam prestando socorro sem risco."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Atropelamento fatal na faixa de pedestres",
+          "scenario": "Motorista sóbrio distrai-se com celular e atropela mortalmente pedestre sobre a faixa.",
+          "application": "Responde por homicídio culposo na direção com causa de aumento de 1/3 à metade (art. 302, § 1º, II)."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Qual a pena do homicídio culposo na direção quando o condutor estava sob influência de álcool (§ 3º)?",
+          "answer": "Reclusão de 5 a 8 anos, além de suspensão ou proibição de se obter a permissão ou habilitação para dirigir (art. 302, § 3º)."
+        }
+      ]
+    },
+    "306": {
+      "summary": "O art. 306 define o crime de embriaguez ao volante (detenção de 6 meses a 3 anos, multa e suspensão da CNH), exigindo capacidade psicomotora alterada constatada por índice ou sinais clínicos.",
+      "points": [
+        {
+          "title": "Constatação (§§ 1º e 2º)",
+          "text": "1) Concentração >= 6 dg/L no sangue OU >= 0,3 mg/L no bafômetro; OU 2) Sinais que indiquem alteração da capacidade psicomotora (vídeo, prova testemunhal, exame clínico — não depende só do bafômetro!)."
+        },
+        {
+          "title": "Crime de Perigo Abstrato",
+          "text": "Segundo o STJ e STF, basta dirigir com concentração igual/superior ao limite legal ou capacidade alterada, mesmo sem zigue-zague ou acidente."
+        },
+        {
+          "title": "Pegadinha de Prova",
+          "text": "Condutor não é obrigado a soprar o bafômetro (não autoincriminação), mas pode ser condenado pelo art. 306 se houver vídeo, exame clínico e testemunhas atestando os sinais de alteração psicomotora."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Recusa ao bafômetro com sinais evidentes de embriaguez",
+          "scenario": "Motorista visivelmente embriagado, com fala arrastada e odor etílico, recusa o bafômetro na blitz.",
+          "application": "Autuado administrativamente pelo art. 165-A e também pode responder pelo crime do art. 306 mediante termo de constatação de sinais, vídeo e testemunhas (§§ 1º, II e 2º)."
+        }
+      ],
+      "questions": [
+        {
+          "question": "A recusa ao teste do bafômetro impede a responsabilização penal pelo crime do art. 306 do CTB?",
+          "answer": "Não. Pelo art. 306, § 1º, II e § 2º, a alteração psicomotora pode ser comprovada por exame clínico, perícia, vídeo, prova testemunhal ou outros meios em direito admitidos."
+        }
+      ]
+    }
+  }
+}

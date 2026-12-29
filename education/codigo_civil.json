@@ -1,0 +1,307 @@
+{
+  "schema_version": 1,
+  "norm_id": "br:cc:2002",
+  "version": 1,
+  "articles": {
+    "1": {
+      "summary": "O art. 1º consagra a capacidade de direito universal: toda pessoa natural é capaz de titularizar direitos e deveres na ordem civil, independentemente de idade ou discernimento.",
+      "points": [
+        {
+          "title": "Capacidade de Direito x de Fato",
+          "text": "Capacidade de direito (de gozo) pertence a TODA pessoa humana desde o nascimento com vida; capacidade de fato (de exercício) depende da maioridade e plenitude civil."
+        },
+        {
+          "title": "Ligação com o Art. 2º (Nascituro)",
+          "text": "A personalidade civil começa do nascimento com vida, mas a lei põe a salvo, desde a concepção, os direitos do nascituro."
+        },
+        {
+          "title": "Pegadinha de Prova",
+          "text": "Um bebê recém-nascido ou um menor de 16 anos NÃO tem capacidade de fato (exercício pessoal), mas POSSUI plena capacidade de direito (pode ser proprietário de imóvel, herdeiro, etc.)."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Herança para recém-nascido",
+          "scenario": "Um bebê de 2 meses recebe imóvel por herança ou doação.",
+          "application": "Pelo art. 1º, ele tem capacidade de direito para adquirir e ser titular do imóvel, sendo representado pelos pais para os atos de exercício."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Existe no Código Civil alguma pessoa natural privada da capacidade de direito?",
+          "answer": "Não. Pelo art. 1º, toda pessoa é capaz de direitos e deveres na ordem civil (o que varia nos arts. 3º e 4º é apenas a capacidade de exercício/fato)."
+        }
+      ]
+    },
+    "3": {
+      "summary": "Após o Estatuto da Pessoa com Deficiência (Lei 13.146/2015), o art. 3º restringiu a incapacidade absoluta exclusivamente aos menores de 16 anos.",
+      "points": [
+        {
+          "title": "Hipótese Única de Incapacidade Absoluta",
+          "text": "São absolutamente incapazes APENAS os menores de 16 anos (critério puramente etário). Atos praticados diretamente por eles sem representação são nulos (art. 166, I)."
+        },
+        {
+          "title": "Mudança da Lei 13.146/2015",
+          "text": "Os incisos I, II e III (enfermidade/deficiência mental e falta de discernimento) foram revogados: pessoa com deficiência é em regra plenamente capaz."
+        },
+        {
+          "title": "Pegadinha de Prova",
+          "text": "Quem não pode exprimir a vontade por causa transitória ou permanente (ex.: pessoa em coma) não é absolutamente incapaz — passou a ser RELATIVAMENTE incapaz (art. 4º, III)."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Compra de carro por jovem de 15 anos",
+          "scenario": "Um adolescente de 15 anos assina sozinho contrato de compra de motocicleta sem participação dos pais.",
+          "application": "Como é absolutamente incapaz (art. 3º), o negócio jurídico é NULO de pleno direito (art. 166, I)."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Atualmente, quais são os absolutamente incapazes previstos no art. 3º do Código Civil?",
+          "answer": "Apenas os menores de 16 (dezesseis) anos."
+        }
+      ]
+    },
+    "4": {
+      "summary": "O art. 4º define os relativamente incapazes (que praticam atos mediante assistência, sob pena de anulabilidade): jovens de 16 a 18 anos, ébrios habituais, viciados em tóxico, quem não puder exprimir vontade e pródigos.",
+      "points": [
+        {
+          "title": "Rol Atual do Art. 4º",
+          "text": "I - maiores de 16 e menores de 18 anos; II - ébrios habituais e viciados em tóxico; III - quem, por causa transitória ou permanente, não puder exprimir sua vontade; IV - os pródigos."
+        },
+        {
+          "title": "Regime Jurídico",
+          "text": "Devem ser ASSISTIDOS (e não representados). Ato praticado sem assistência é ANULÁVEL no prazo decadencial de 4 anos (não é nulo)."
+        },
+        {
+          "title": "Pegadinha de Prova",
+          "text": "Pessoa em coma profundo (incapaz de exprimir vontade) enquadra-se no art. 4º, III (relativamente incapaz), e não mais no art. 3º."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Contrato assinado por jovem de 17 anos sozinho",
+          "scenario": "Menor com 17 anos (não emancipado) contrata empréstimo sem assistência dos pais.",
+          "application": "Pelo art. 4º, I c/c art. 171, I, o contrato é anulável (e não nulo)."
+        }
+      ],
+      "questions": [
+        {
+          "question": "O pródigo precisa de assistência para qualquer ato da vida civil, como casar ou votar?",
+          "answer": "Não. A interdição do pródigo restringe-se basicamente a atos de disposição patrimonial (emprestar, transigir, dar quitação, alienar, hipotecar — art. 1.782)."
+        }
+      ]
+    },
+    "5": {
+      "summary": "O art. 5º fixa a maioridade civil aos 18 anos completos e lista as cinco causas de emancipação antecipada da incapacidade.",
+      "points": [
+        {
+          "title": "Emancipação Voluntária (Inc. I)",
+          "text": "Concessão dos pais (ou de um na falta do outro) por instrumento público, sem precisar de juiz, ou por sentença judicial ouvido o tutor, desde que o menor tenha 16 anos completos."
+        },
+        {
+          "title": "Emancipação Legal (Inc. II a V)",
+          "text": "Casamento; exercício de emprego público efetivo; colação de grau em ensino superior; estabelecimento civil ou comercial (ou relação de emprego) com economia própria aos 16 anos completos."
+        },
+        {
+          "title": "Pegadinha de Prova",
+          "text": "Emancipação voluntária pelos pais NÃO exige homologação judicial, e é irrevogável; além disso, o divórcio posterior do menor casado NÃO faz retornar à incapacidade."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Casamento válido aos 16 anos e divórcio aos 17",
+          "scenario": "Jovem se casa legalmente aos 16 anos e se divorcia aos 17.",
+          "application": "Permanece plenamente capaz: a emancipação pelo casamento (art. 5º, II) é definitiva e não retroage com a dissolução do vínculo."
+        }
+      ],
+      "questions": [
+        {
+          "question": "A concessão de emancipação pelos pais a filho de 16 anos precisa de autorização ou homologação do juiz?",
+          "answer": "Não. Pelo art. 5º, parágrafo único, I, faz-se mediante instrumento público, independentemente de homologação judicial (a via judicial só é exigida quando há tutor)."
+        }
+      ]
+    },
+    "11": {
+      "summary": "O art. 11 protege os direitos da personalidade (vida, integridade, nome, imagem, honra, privacidade), declarando-os intransmissíveis, irrenunciáveis e insuscetíveis de limitação voluntária.",
+      "points": [
+        {
+          "title": "Características Centrais",
+          "text": "Intransmissibilidade, irrenunciabilidade e indisponibilidade relativa (não podem sofrer limitação voluntária permanente ou geral, salvo exceções legais)."
+        },
+        {
+          "title": "Enunciado 4 do CJF",
+          "text": "O exercício dos direitos da personalidade pode sofrer limitação voluntária temporária e específica, desde que não seja permanente nem geral e não ofenda a dignidade (ex.: contrato de cessão temporária de uso de imagem)."
+        },
+        {
+          "title": "Tutela (Art. 12)",
+          "text": "Pode-se exigir que cesse a ameaça ou lesão a direito da personalidade e reclamar perdas e danos."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Cláusula de renúncia definitiva de imagem",
+          "scenario": "Contrato estipula que o modelo renuncia para sempre a qualquer direito sobre sua própria imagem e intimidade.",
+          "application": "Nula a renúncia absoluta por violação ao art. 11 do CC (admite-se apenas licença de uso específica e limitada)."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Direitos da personalidade podem ser vendidos ou renunciados definitivamente por contrato?",
+          "answer": "Não. O art. 11 estabelece que são intransmissíveis e irrenunciáveis, não podendo seu exercício sofrer limitação voluntária permanente ou geral."
+        }
+      ]
+    },
+    "104": {
+      "summary": "O art. 104 estabelece os três requisitos essenciais de validade do negócio jurídico (plano da validade da Escada Ponteana).",
+      "points": [
+        {
+          "title": "Três Requisitos de Validade",
+          "text": "I - Agente capaz; II - Objeto lícito, possível, determinado ou determinável; III - Forma prescrita ou não defesa (proibida) em lei."
+        },
+        {
+          "title": "Regra da Forma Livre (Art. 107)",
+          "text": "A validade da declaração de vontade não dependerá de forma especial, senão quando a lei expressamente a exigir (ex.: escritura pública para imóveis acima de 30 salários mínimos — art. 108)."
+        },
+        {
+          "title": "Pegadinha de Prova",
+          "text": "Existência (agente, vontade, objeto, forma) difere de Validade (art. 104: capacidade, licitude/possibilidade/determinabilidade, forma legal) e de Eficácia (condição, termo, encargo)."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Compra e venda de imóvel de alto valor por contrato particular",
+          "scenario": "Duas pessoas capazes negociam casa de R$ 400 mil apenas por contrato de gaveta sem escritura pública.",
+          "application": "Viola o requisito de forma prescrita em lei (art. 104, III c/c art. 108), sendo nulo quanto à transferência real da propriedade (art. 166, IV)."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Qual o defeito de um negócio jurídico cujo objeto já nasceu fisicamente impossível ou ilícito?",
+          "answer": "É nulo de pleno direito por violação ao requisito de validade do art. 104, II (art. 166, II do CC)."
+        }
+      ]
+    },
+    "186": {
+      "summary": "O art. 186 define o ato ilícito civil clássico (responsabilidade subjetiva): ação ou omissão voluntária, negligência ou imprudência que viole direito e cause dano, ainda que exclusivamente moral.",
+      "points": [
+        {
+          "title": "Elementos da Responsabilidade Subjetiva",
+          "text": "Conduta humana (ação/omissão), culpa lato sensu (dolo ou culpa — negligência, imprudência, imperícia), nexo de causalidade e dano (patrimonial ou exclusivamente moral)."
+        },
+        {
+          "title": "Dano Exclusivamente Moral",
+          "text": "O art. 186 consolidou no Código Civil a reparabilidade autônoma do dano exclusivamente moral (Súmula 37 do STJ permite cumular dano material e moral do mesmo fato)."
+        },
+        {
+          "title": "Abuso de Direito (Art. 187)",
+          "text": "Também comete ato ilícito quem excede manifestamente os limites do fim econômico ou social, boa-fé ou bons costumes (responsabilidade objetiva segundo Enunciado 37 CJF)."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Negativação indevida sem dano financeiro direto",
+          "scenario": "Empresa inclui nome de consumidor adimplente no cadastro de inadimplentes por erro de sistema.",
+          "application": "Mesmo sem prejuízo material comprovado, há violação de direito e dano moral in re ipsa nos termos do art. 186."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Para configurar ato ilícito pelo art. 186, é obrigatório haver prejuízo financeiro (dano material)?",
+          "answer": "Não. O art. 186 prevê expressamente 'ainda que exclusivamente moral'."
+        }
+      ]
+    },
+    "421": {
+      "summary": "O art. 421 consagra a função social do contrato e, após a Lei da Liberdade Econômica (2019), o princípio da intervenção mínima e da excepcionalidade da revisão contratual.",
+      "points": [
+        {
+          "title": "Função Social do Contrato",
+          "text": "A liberdade contratual não é absoluta: deve respeitar limites internos (equilíbrio entre partes, boa-fé) e externos (não prejudicar terceiros e a coletividade)."
+        },
+        {
+          "title": "Intervenção Mínima (Parágrafo único — Lei 13.874/2019)",
+          "text": "Nas relações contratuais privadas (civis e empresariais), prevalecem a intervenção mínima e a excepcionalidade da revisão contratual pelo Judiciário."
+        },
+        {
+          "title": "Regra Complementar (Art. 421-A)",
+          "text": "Contratos civis e empresariais presumem-se paritários e simétricos até presença de elementos concretos que justifiquem o afastamento."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Pedido genérico de revisão judicial entre empresas",
+          "scenario": "Uma empresa pede ao juiz para alterar cláusula de preço livremente negociada alegando apenas que o contrato ficou menos lucrativo.",
+          "application": "Pelo art. 421, parágrafo único e art. 421-A, o Judiciário deve respeitar a alocação de riscos e revisar apenas em hipóteses excepcionais."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Qual o princípio acrescentado ao parágrafo único do art. 421 pela Lei da Liberdade Econômica?",
+          "answer": "O princípio da intervenção mínima e da excepcionalidade da revisão contratual nas relações contratuais privadas."
+        }
+      ]
+    },
+    "927": {
+      "summary": "O art. 927 fixa a obrigação de indenizar decorrente de ato ilícito e consagra, em seu parágrafo único, a cláusula geral de responsabilidade civil objetiva (teoria do risco).",
+      "points": [
+        {
+          "title": "Regra Geral (Caput)",
+          "text": "Aquele que, por ato ilícito (arts. 186 e 187), causar dano a outrem, fica obrigado a repará-lo."
+        },
+        {
+          "title": "Responsabilidade Objetiva (Parágrafo único)",
+          "text": "Independe de culpa em dois casos: 1) quando especificado em lei (ex.: CDC, dano ambiental); ou 2) quando a atividade normalmente desenvolvida pelo autor implicar, por sua natureza, risco para direitos de outrem."
+        },
+        {
+          "title": "Pegadinha de Prova",
+          "text": "Responsabilidade objetiva dispensa a prova de culpa/dolo, mas NÃO dispensa a prova da conduta, do dano e do nexo de causalidade."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Atividade de transporte de valores ou explosivos",
+          "scenario": "Empresa que transporta produtos químicos perigosos causa acidente durante operação rotineira sem comprovação de falha humana.",
+          "application": "Pelo art. 927, parágrafo único, responde objetivamente pelo risco inerente à atividade normalmente desenvolvida."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Quais são as duas situações do art. 927, parágrafo único em que há obrigação de indenizar independentemente de culpa?",
+          "answer": "Nos casos especificados em lei ou quando a atividade normalmente desenvolvida pelo autor do dano implicar, por sua natureza, risco para os direitos de outrem."
+        }
+      ]
+    },
+    "1228": {
+      "summary": "O art. 1.228 define os 4 poderes do proprietário (GRUD: gozar, reaver, usar e dispor) e impõe a função socioambiental da propriedade.",
+      "points": [
+        {
+          "title": "Atributos da Propriedade (GRUD)",
+          "text": "Usar (ius utendi), Gozar/fruir (ius fruendi), Dispor (ius disponendi) e Reaver da posse injusta de terceiro (rei vindicatio)."
+        },
+        {
+          "title": "Função Socioambiental (§ 1º)",
+          "text": "Deve ser exercida em consonância com finalidades econômicas e sociais e preservando flora, fauna, belezas naturais, equilíbrio ecológico e patrimônio histórico/artístico."
+        },
+        {
+          "title": "Vedação aos Atos Emulativos (§ 2º)",
+          "text": "São defesos atos que não trazem ao proprietário qualquer comodidade ou utilidade e sejam animados pela intenção de prejudicar outrem."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Construção de muro sem utilidade apenas para bloquear vista do vizinho",
+          "scenario": "Proprietário ergue paredão falso sem função prática unicamente para tirar a ventilação e luz solar do vizinho.",
+          "application": "Ato emulativo vedado pelo art. 1.228, § 2º do Código Civil (abuso do direito de propriedade)."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Qual ação protege o atributo 'reaver a coisa do poder de quem injustamente a possua ou detenha'?",
+          "answer": "A ação reivindicatória (baseada no domínio — art. 1.228 do CC), distinta das ações possessórias."
+        }
+      ]
+    }
+  }
+}

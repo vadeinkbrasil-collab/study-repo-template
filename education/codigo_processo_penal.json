@@ -1,0 +1,307 @@
+{
+  "schema_version": 1,
+  "norm_id": "br:cpp:1941",
+  "version": 1,
+  "articles": {
+    "1": {
+      "summary": "O art. 1º fixa o âmbito territorial de aplicação do CPP em todo o Brasil e enumera matérias com ritos ou competências próprias (como tratados internacionais, crimes militares e crimes de responsabilidade).",
+      "points": [
+        {
+          "title": "Territorialidade (Locus Regit Actum)",
+          "text": "A lei processual penal brasileira aplica-se aos processos que tramitam em território nacional, mesmo que o fato tenha ocorrido no exterior (nos casos de extraterritorialidade)."
+        },
+        {
+          "title": "Aplicação Subsidiária (Parágrafo único)",
+          "text": "Mesmo em procedimentos regulados por leis especiais, aplica-se o CPP subsidiariamente quando a lei especial não dispuser de modo diverso."
+        },
+        {
+          "title": "Aplicação Imediata (Art. 2º — Tempus Regit Actum)",
+          "text": "A lei processual penal aplica-se desde logo, sem prejuízo da validade dos atos já realizados sob a vigência da lei anterior."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Nova lei processual com processo em andamento",
+          "scenario": "Durante uma ação penal já iniciada, entra em vigor lei alterando o prazo de apresentação de alegações finais.",
+          "application": "A nova regra processual aplica-se imediatamente aos atos futuros, preservando-se os atos pretéritos válidos (arts. 1º e 2º)."
+        }
+      ],
+      "questions": [
+        {
+          "question": "A lei processual penal mais gravosa retroage para anular atos válidos já praticados ou não se aplica a processos em curso?",
+          "answer": "Ela não retroage para invalidar atos já realizados, mas aplica-se imediatamente aos atos futuros (princípio tempus regit actum — art. 2º do CPP)."
+        }
+      ]
+    },
+    "4": {
+      "summary": "O art. 4º atribui às autoridades policiais (Polícias Civil e Federal) a função de polícia judiciária para apuração das infrações penais e de sua autoria, sem excluir autoridades administrativas competentes.",
+      "points": [
+        {
+          "title": "Polícia Judiciária x Polícia Administrativa",
+          "text": "Polícia judiciária (repressiva/investigativa: Delegado de Polícia) atua em regra após a infração penal. Polícia ostensiva/administrativa (PM/PRF) atua preventivamente."
+        },
+        {
+          "title": "Inquérito Policial Não É Exclusivo (Parágrafo único)",
+          "text": "Outras autoridades administrativas podem investigar dentro de suas atribuições legais (ex.: CPIs, Receita Federal, COAF, além do poder investigatório do Ministério Público reconhecido pelo STF)."
+        },
+        {
+          "title": "Pegadinha de Prova",
+          "text": "O inquérito policial é procedimento administrativo inquisitivo e dispensável (art. 39, § 5º): o MP pode denunciar diretamente se já tiver elementos suficientes de autoria e materialidade."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Investigação parlamentar em CPI",
+          "scenario": "Comissão Parlamentar de Inquérito colhe provas de desvio de verbas públicas e encaminha relatório ao Ministério Público.",
+          "application": "Pelo art. 4º, parágrafo único, a investigação policial não exclui a atuação de outras autoridades previstas em lei ou na Constituição."
+        }
+      ],
+      "questions": [
+        {
+          "question": "A polícia judiciária detém o monopólio exclusivo das investigações criminais no Brasil?",
+          "answer": "Não. Pelo art. 4º, parágrafo único do CPP (e jurisprudência do STF), a competência policial não exclui a de outras autoridades administrativas e do Ministério Público."
+        }
+      ]
+    },
+    "5": {
+      "summary": "O art. 5º define os modos de instauração do inquérito policial nos crimes de ação pública (de ofício, por requisição do juiz/MP, por requerimento do ofendido ou via delatio criminis).",
+      "points": [
+        {
+          "title": "Formas de Instauração",
+          "text": "Ação pública incondicionada: de ofício (portaria), por auto de prisão em flagrante, por requisição do juiz/MP (obrigatória), por requerimento do ofendido ou por delatio criminis do povo (§ 3º)."
+        },
+        {
+          "title": "Ação Condicionada e Privada (§§ 4º e 5º)",
+          "text": "Na ação pública condicionada, o IP NÃO pode ser iniciado sem a representação da vítima; na ação privada, só mediante requerimento de quem tenha qualidade para intentá-la."
+        },
+        {
+          "title": "Denúncia Anônima (Delatio Criminis Apócrifa)",
+          "text": "A delação anônima isolada NÃO autoriza instauração imediata de inquérito: exige verificação preliminar da procedência das informações (§ 3º e STF)."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Indeferimento de requerimento da vítima",
+          "scenario": "Ofendido pede abertura de inquérito policial, mas o delegado indefere por entender não haver indícios.",
+          "application": "Pelo art. 5º, § 2º, cabe recurso administrativo ao Chefe de Polícia (Delegado-Geral)."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Qual recurso cabe contra o despacho do delegado que indefere requerimento de abertura de inquérito (§ 2º)?",
+          "answer": "Recurso administrativo para o Chefe de Polícia (art. 5º, § 2º do CPP)."
+        }
+      ]
+    },
+    "17": {
+      "summary": "O art. 17 estabelece o princípio da indisponibilidade do inquérito policial: uma vez instaurado, a autoridade policial não pode mandar arquivar os autos.",
+      "points": [
+        {
+          "title": "Indisponibilidade pelo Delegado",
+          "text": "Mesmo que o delegado conclua que o fato é atípico ou que não há autor identificável, deve encerrar o relatório e remeter os autos ao juízo/Ministério Público."
+        },
+        {
+          "title": "Regra Atual de Arquivamento (Art. 28 — Pacote Anticrime / ADI 6298)",
+          "text": "Cabe ao órgão do Ministério Público ordenar o arquivamento do inquérito e submetê-lo à instância de revisão ministerial competente (e comunicar vítima, investigado e juiz)."
+        },
+        {
+          "title": "Pegadinha de Prova",
+          "text": "O delegado PODE deixar de instaurar o inquérito quando o requerimento não tiver base mínima (art. 5º, § 2º), mas DEPOIS de instaurado, nunca pode arquivá-lo (art. 17)."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Fato atípico constatado durante investigação",
+          "scenario": "Delegado verifica ao final do inquérito que o suspeito agiu em clara legítima defesa.",
+          "application": "Ele não pode arquivar o procedimento por conta própria (art. 17): deve relatar suas conclusões e encaminhar ao MP."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Se o delegado perceber que não houve crime após instaurar o inquérito policial, ele pode determinar diretamente o arquivamento?",
+          "answer": "Não. Pelo art. 17 do CPP, a autoridade policial não pode mandar arquivar autos de inquérito."
+        }
+      ]
+    },
+    "24": {
+      "summary": "O art. 24 disciplina a titularidade da ação penal pública (denúncia do Ministério Público) e prevê a sucessão processual do direito de representação em caso de morte ou ausência (CADI).",
+      "points": [
+        {
+          "title": "Ação Incondicionada x Condicionada",
+          "text": "Incondicionada: MP denuncia independentemente de manifestação da vítima. Condicionada: exige condição de procedibilidade (representação do ofendido ou requisição do Ministro da Justiça)."
+        },
+        {
+          "title": "Ordem Sucessória — CADI (§ 1º)",
+          "text": "No caso de morte ou ausência declarada da vítima, o direito de representação passa ao Cônjuge (ou companheiro), Ascendente, Descendente ou Irmão (CADI)."
+        },
+        {
+          "title": "Prazo da Representação (Art. 38)",
+          "text": "6 meses contados do dia em que o ofendido vier a saber quem é o autor do crime (prazo decadencial penal — inclui o dia do começo, art. 10 CP)."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Crime contra o patrimônio público",
+          "scenario": "Funcionário causa dano doloso a bem de município em crime que, entre particulares, exigiria queixa ou representação.",
+          "application": "Pelo art. 24, § 2º, quando praticado em detrimento do patrimônio ou interesse da União, Estado ou Município, a ação penal é pública."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Quem assume o direito de representação se a vítima falecer antes de exercê-lo?",
+          "answer": "O cônjuge (ou companheiro), ascendente, descendente ou irmão — mnemônico CADI (art. 24, § 1º do CPP)."
+        }
+      ]
+    },
+    "155": {
+      "summary": "O art. 155 adota o sistema do livre convencimento motivado (persuasão racional) e proíbe que o juiz condene exclusivamente com base em elementos do inquérito policial, salvo provas cautelares, não repetíveis e antecipadas.",
+      "points": [
+        {
+          "title": "Vedação à Condenação Só pelo Inquérito",
+          "text": "Elementos informativos colhidos na investigação sem contraditório judicial NÃO podem fundamentar isoladamente uma sentença condenatória — servem apenas para corroborar provas produzidas em juízo."
+        },
+        {
+          "title": "3 Exceções Expressas",
+          "text": "Provas CAUTELARES (ex.: interceptação telefônica), NÃO REPETÍVEIS (ex.: exame de corpo de delito de vestígio passageiro) e ANTECIPADAS (colhidas em juízo antes da instrução — art. 366)."
+        },
+        {
+          "title": "Restrição Quanto ao Estado das Pessoas (Parágrafo único)",
+          "text": "Somente quanto ao estado das pessoas (ex.: casamento, filiação, óbito, idade) observam-se as restrições da lei civil (exige-se certidão do registro civil)."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Testemunha ouvida só na delegacia muda versão em juízo",
+          "scenario": "Única testemunha acusa o réu na polícia, mas em juízo diz não reconhecer ninguém, sem nenhuma outra prova judicial.",
+          "application": "Pelo art. 155, o juiz NÃO pode condenar com base exclusiva no depoimento colhido no inquérito."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Quais são as três espécies de provas colhidas na fase investigativa que podem fundamentar decisão judicial mesmo sem repetição em juízo?",
+          "answer": "As provas cautelares, as não repetíveis e as antecipadas (art. 155, caput do CPP)."
+        }
+      ]
+    },
+    "157": {
+      "summary": "O art. 157 determina a inadmissibilidade e o desentranhamento das provas ilícitas e das provas ilícitas por derivação (teoria dos frutos da árvore envenenada), prevendo as exceções da fonte independente e da descoberta inevitável.",
+      "points": [
+        {
+          "title": "Provas Ilícitas e Derivação (Caput e § 1º)",
+          "text": "Obtidas com violação a normas constitucionais ou legais devem ser desentranhadas. Também são inadmissíveis as provas derivadas das ilícitas (frutos da árvore envenenada)."
+        },
+        {
+          "title": "Duas Exceções (§§ 1º e 2º)",
+          "text": "1) Ausência de nexo de causalidade entre a prova ilícita e a derivada; 2) Quando as derivadas puderem ser obtidas por fonte independente (que por si só conduziria ao fato)."
+        },
+        {
+          "title": "Pegadinha de Prova (§ 5º — Juiz Contaminado)",
+          "text": "O juiz que conhecer do conteúdo da prova declarada inadmissível não poderá proferir a sentença ou acórdão (regra do Pacote Anticrime, com modulação na ADI 6298/STF)."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Busca domiciliar sem mandado e sem fundada suspeita",
+          "scenario": "Polícia invade casa sem mandado nem flagrante prévio e encontra drogas lá dentro.",
+          "application": "A entrada é ilícita e contamina a apreensão resultante (art. 157, § 1º), impondo o desentranhamento da prova e absolvição por ausência de prova lícita."
+        }
+      ],
+      "questions": [
+        {
+          "question": "O que dispõe o art. 157 sobre as provas derivadas de uma prova ilícita?",
+          "answer": "São igualmente inadmissíveis (teoria dos frutos da árvore envenenada), salvo quando não evidenciado nexo de causalidade entre umas e outras ou quando as derivadas puderem ser obtidas por fonte independente."
+        }
+      ]
+    },
+    "302": {
+      "summary": "O art. 302 define as 4 hipóteses legais de prisão em flagrante delito: flagrante próprio (I e II), flagrante impróprio ou quase-flagrante (III) e flagrante presumido ou ficto (IV).",
+      "points": [
+        {
+          "title": "Flagrante Próprio / Real (Inc. I e II)",
+          "text": "Quem ESTÁ cometendo a infração penal ou ACABA de cometê-la (ainda no local ou sem fuga concluída)."
+        },
+        {
+          "title": "Flagrante Impróprio / Quase-Flagrante (Inc. III)",
+          "text": "Quem É PERSEGUIDO, logo após, pela autoridade, ofendido ou qualquer pessoa, em situação que faça presumir ser autor da infração (exige perseguição contínua)."
+        },
+        {
+          "title": "Flagrante Presumido / Ficto (Inc. IV)",
+          "text": "Quem É ENCONTRADO, logo depois, com instrumentos, armas, objetos ou papéis que façam presumir ser ele autor (aqui NÃO há perseguição prévia, há encontro casual/investigativo)."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Detenção em blitz horas após o roubo",
+          "scenario": "Sem perseguição contínua, motorista é parado 2 horas após o crime em barreira policial portando a arma e a carteira da vítima.",
+          "application": "Configura flagrante presumido/ficto previsto no art. 302, IV do CPP."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Existe prazo fixo de '24 horas' na lei para caracterizar a prisão em flagrante?",
+          "answer": "Não! O art. 302 não fixa prazo em horas: exige imediatidade ('está cometendo', 'acaba de cometer') ou perseguição contínua ('logo após') ou encontro com objetos do crime ('logo depois')."
+        }
+      ]
+    },
+    "312": {
+      "summary": "O art. 312 define os requisitos e fundamentos da prisão preventiva, exigindo prova da materialidade, indício suficiente de autoria, perigo gerado pelo estado de liberdade (periculum libertatis) e ao menos um dos 4 fundamentos.",
+      "points": [
+        {
+          "title": "4 Fundamentos (GOCA) + Periculum Libertatis",
+          "text": "Garantia da ordem pública; garantia da ordem econômica; conveniência da instrução criminal; asseguração da aplicação da lei penal — sempre exigindo demonstração concreta do perigo gerado pelo estado de liberdade do imputado (Lei 13.964/2019)."
+        },
+        {
+          "title": "Proibição por Fatos Antigos (§ 2º)",
+          "text": "A decisão deve ser motivada e fundamentada em receio de perigo e existência concreta de fatos NOVOS ou contemporâneos que justifiquem a medida."
+        },
+        {
+          "title": "Ligação com o Art. 313 (Cabimento)",
+          "text": "Em regra, só cabe preventiva para crimes dolosos com pena máxima superior a 4 anos, reincidentes em crime doloso, ou para garantir medidas protetivas de violência doméstica."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Prisão preventiva baseada apenas na gravidade abstrata do crime",
+          "scenario": "Juiz decreta prisão preventiva dizendo apenas que 'o roubo é crime grave que abala a sociedade', sem fatos concretos ligados ao réu.",
+          "application": "Decisão nula/ilegal: o art. 312, caput e § 2º exige periculum libertatis concreto baseado em fatos novos ou contemporâneos."
+        }
+      ],
+      "questions": [
+        {
+          "question": "A gravidade abstrata do delito basta para decretar a prisão preventiva no art. 312?",
+          "answer": "Não. Exigem-se prova da existência do crime, indício suficiente de autoria, um dos fundamentos do art. 312 e perigo concreto gerado pelo estado de liberdade apoiado em fatos contemporâneos (§ 2º)."
+        }
+      ]
+    },
+    "386": {
+      "summary": "O art. 386 lista as 7 causas de absolvição no processo penal e define seus diferentes reflexos na esfera cível (ação civil ex delicto).",
+      "points": [
+        {
+          "title": "Fazem Coisa Julgada no Cível (Impedem Indenização)",
+          "text": "Inc. I (provada a inexistência do fato) e Inc. IV (provado que o réu NÃO concorreu para a infração penal), além das excludentes de ilicitude do inc. VI quando não houver estado de necessidade em dano a terceiro inocente."
+        },
+        {
+          "title": "NÃO Impedem Indenização Cível",
+          "text": "Inc. II (não haver prova da existência do fato), Inc. V (não existir prova de ter o réu concorrido), Inc. VII (não existir prova suficiente para condenação — in dubio pro reo) e Inc. III (fato não constituir infração penal)."
+        },
+        {
+          "title": "Pegadinha de Prova",
+          "text": "Absolvição por falta de provas (inc. II, V ou VII) NÃO impede que a vítima cobre indenização no juízo cível (art. 66 CPP)."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Absolvição criminal por insuficiência de provas x ação civil",
+          "scenario": "Motorista é absolvido no processo penal pelo art. 386, VII ('não existir prova suficiente para a condenação').",
+          "application": "A vítima ainda pode ingressar com ação indenizatória no cível, pois o inc. VII não nega categoricamente o fato nem a autoria."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Quais incisos do art. 386 impedem definitivamente a propositura de ação civil indenizatória contra o réu absolvido?",
+          "answer": "Quando reconhecida categoricamente a inexistência do fato (inc. I) ou provado que o réu não concorreu para a infração (inc. IV), nos termos do art. 66 do CPP."
+        }
+      ]
+    }
+  }
+}

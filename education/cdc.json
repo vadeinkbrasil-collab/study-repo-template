@@ -1,0 +1,303 @@
+{
+  "schema_version": 1,
+  "norm_id": "br:cdc:1990",
+  "version": 1,
+  "articles": {
+    "2": {
+      "summary": "O art. 2º define o consumidor padrão (strictu sensu) como toda pessoa física ou jurídica que adquire ou utiliza produto ou serviço como destinatário final.",
+      "points": [
+        {
+          "title": "Teoria Finalista Mitigada (STJ)",
+          "text": "Destinatário final é quem retira o bem do mercado sem revenda ou uso direto como insumo produtivo. Contudo, o STJ admite o CDC excepcionalmente para PJ ou profissional vulnerável (finalismo aprofundado)."
+        },
+        {
+          "title": "Consumidor por Equiparação (Parágrafo único)",
+          "text": "Equipara-se a consumidor a coletividade de pessoas, ainda que indetermináveis, que haja intervindo nas relações de consumo (além dos arts. 17 e 29)."
+        },
+        {
+          "title": "Pegadinha de Prova",
+          "text": "Pessoa jurídica PODE ser consumidora pelo art. 2º, desde que seja destinatária final (fática e econômica) ou apresente vulnerabilidade concreta."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Compra de matéria-prima x compra para uso interno",
+          "scenario": "Uma grande rede de supermercados compra caminhões refrigerados para distribuir suas mercadorias.",
+          "application": "Como os caminhões integram a cadeia produtiva e não há vulnerabilidade, em regra aplica-se o Código Civil, e não o CDC (art. 2º)."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Uma pessoa jurídica pode figurar como consumidora nos termos literais do art. 2º do CDC?",
+          "answer": "Sim. O art. 2º inclui expressamente 'toda pessoa física ou jurídica' que adquira ou utilize produto ou serviço como destinatário final."
+        }
+      ]
+    },
+    "3": {
+      "summary": "O art. 3º conceitua fornecedor de forma ampla (PF, PJ pública ou privada, nacional ou estrangeira e entes despersonalizados) e define produto e serviço.",
+      "points": [
+        {
+          "title": "Amplitude do Conceito de Fornecedor",
+          "text": "Inclui entes despersonalizados (ex.: massa falida, sociedade de fato) e exige habitualidade/profissionalismo na atividade de produção, distribuição ou prestação."
+        },
+        {
+          "title": "Serviços Mediante Remuneração (§ 2º)",
+          "text": "Abrange serviços bancários, financeiros, de crédito e securitários (Súmula 297 STJ: aplica-se o CDC às instituições financeiras), salvo relações de caráter trabalhista."
+        },
+        {
+          "title": "Pegadinha de Prova",
+          "text": "A remuneração do serviço pode ser INDIRETA (ex.: estacionamento 'gratuito' de shopping ou plataforma digital monetizada por dados/publicidade)."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Venda esporádica de carro usado entre particulares",
+          "scenario": "Um médico vende seu próprio carro particular pela internet para outro cidadão.",
+          "application": "Não há habitualidade empresarial/profissional nem fornecedor (art. 3º): aplica-se o Código Civil, e não o CDC."
+        }
+      ],
+      "questions": [
+        {
+          "question": "O CDC aplica-se aos contratos bancários e financeiros?",
+          "answer": "Sim. O art. 3º, § 2º menciona expressamente os serviços de natureza bancária, financeira, de crédito e securitária (Súmula 297 do STJ)."
+        }
+      ]
+    },
+    "4": {
+      "summary": "O art. 4º estabelece os objetivos e princípios da Política Nacional das Relações de Consumo, com destaque para a vulnerabilidade do consumidor e a boa-fé objetiva.",
+      "points": [
+        {
+          "title": "Vulnerabilidade x Hipossuficiência",
+          "text": "Vulnerabilidade (art. 4º, I) é PRESUNÇÃO ABSOLUTA de direito material para todo consumidor; hipossuficiência (art. 6º, VIII) é critério processual analisado caso a caso para inverter o ônus da prova."
+        },
+        {
+          "title": "Boa-fé e Equilíbrio (Inc. III)",
+          "text": "Harmonização dos interesses com base na boa-fé objetiva e no equilíbrio nas relações entre consumidores e fornecedores."
+        },
+        {
+          "title": "Superendividamento (Inc. X — Lei 14.181/2021)",
+          "text": "Prevenção e tratamento do superendividamento como forma de evitar a exclusão social do consumidor."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Consumidor milionário ainda é vulnerável?",
+          "scenario": "Um executivo de alta renda compra automóvel com falha técnica complexa no sistema eletrônico.",
+          "application": "Sim: pelo art. 4º, I, ele possui vulnerabilidade técnica/jurídica presumida perante a montadora, mesmo não sendo hipossuficiente financeiro."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Vulnerabilidade e hipossuficiência no CDC significam a mesma coisa?",
+          "answer": "Não. Todo consumidor é presumidamente vulnerável (art. 4º, I — direito material); já a hipossuficiência é técnica ou econômica no processo (art. 6º, VIII) e depende de análise do juiz."
+        }
+      ]
+    },
+    "6": {
+      "summary": "O art. 6º elenca os direitos básicos do consumidor, incluindo proteção à vida/saúde, informação clara, revisão contratual por fato superveniente e inversão do ônus da prova.",
+      "points": [
+        {
+          "title": "Revisão Contratual (Inc. V)",
+          "text": "Modificação das cláusulas desproporcionais ou revisão em razão de fatos supervenientes que as tornem excessivamente onerosas (sem exigir que o fato seja imprevisível, diferente do CC)."
+        },
+        {
+          "title": "Inversão do Ônus da Prova (Inc. VIII)",
+          "text": "O juiz pode inverter o ônus da prova a favor do consumidor quando for VEROSSÍMIL a alegação OU quando ele for HIPOSSUFICIENTE (requisitos alternativos)."
+        },
+        {
+          "title": "Mínimo Existencial (Inc. XI e XII)",
+          "text": "Preservação do mínimo existencial na repactuação de dívidas de consumo (Lei 14.181/2021)."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Cobrança de empréstimo consignado não reconhecido",
+          "scenario": "Aposentado alega nunca ter assinado contrato de empréstimo descontado do seu benefício.",
+          "application": "Presente a verossimilhança ou hipossuficiência (art. 6º, VIII), o juiz inverte o ônus da prova para que o banco apresente o contrato assinado."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Para inverter o ônus da prova no art. 6º, VIII, é preciso cumular verossimilhança E hipossuficiência?",
+          "answer": "Não. O inciso usa a conjunção alternativa 'OU': basta estar presente a verossimilhança da alegação OU a hipossuficiência."
+        }
+      ]
+    },
+    "12": {
+      "summary": "O art. 12 trata da responsabilidade objetiva pelo FATO DO PRODUTO (acidente de consumo), responsabilizando fabricante, produtor, construtor e importador (e o comerciante apenas subsidiariamente no art. 13).",
+      "points": [
+        {
+          "title": "Fato (Defeito) x Vício",
+          "text": "Fato do produto (art. 12) afeta a SEGURANÇA causando dano físico/moral/patrimonial além do produto (ex.: panela explode e fere o usuário). Vício (art. 18) afeta qualidade/quantidade apenas do bem."
+        },
+        {
+          "title": "Excludentes de Responsabilidade (§ 3º)",
+          "text": "Só afasta a responsabilidade provando que: I - não colocou o produto no mercado; II - embora haja colocado, o defeito inexiste; III - culpa exclusiva do consumidor ou de terceiro (nunca culpa concorrente total)."
+        },
+        {
+          "title": "Prazo Prescricional (Art. 27)",
+          "text": "5 anos para reparação pelos danos causados por fato do produto ou do serviço, contados do conhecimento do dano e de sua autoria."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Responsabilidade da loja no acidente de consumo",
+          "scenario": "Um liquidificador regularmente identificado com marca nacional explode na cozinha do cliente.",
+          "application": "Pelo art. 12 c/c art. 13, responde objetivamente o fabricante identificado; o comerciante só responde se não for possível identificar o fabricante/produtor/importador."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Qual o prazo para pedir indenização por acidente de consumo (fato do produto, art. 12)?",
+          "answer": "5 anos (prescrição — art. 27 do CDC), e não 30/90 dias (que são prazos decadenciais para vícios no art. 26)."
+        }
+      ]
+    },
+    "14": {
+      "summary": "O art. 14 consagra a responsabilidade objetiva pelo FATO DO SERVIÇO, com exceção expressa para os profissionais liberais, cuja responsabilidade pessoal depende da verificação de culpa.",
+      "points": [
+        {
+          "title": "Regra Geral Objetiva (Caput)",
+          "text": "O fornecedor de serviços responde independentemente de culpa pelos danos causados por defeitos na prestação ou informações insuficientes sobre fruição e riscos."
+        },
+        {
+          "title": "Exceção dos Profissionais Liberais (§ 4º)",
+          "text": "A responsabilidade pessoal dos profissionais liberais (médico, advogado, dentista, engenheiro atuando pessoalmente) será apurada mediante a verificação de CULPA (subjetiva)."
+        },
+        {
+          "title": "Pegadinha de Prova",
+          "text": "A exceção do § 4º protege apenas a responsabilidade PESSOAL do profissional liberal; hospitais, clínicas e escritórios respondem objetivamente."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Médico autônomo x Hospital",
+          "scenario": "Paciente sofre complicação em cirurgia e processa o médico cirurgião e o hospital.",
+          "application": "Para responsabilizar pessoalmente o médico, exige-se comprovação de culpa (§ 4º); o hospital responde objetivamente pela falha do serviço hospitalar."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Todo fornecedor de serviço responde objetivamente no art. 14 do CDC?",
+          "answer": "Não. O art. 14, § 4º traz uma exceção: a responsabilidade pessoal dos profissionais liberais é apurada mediante verificação de culpa (responsabilidade subjetiva)."
+        }
+      ]
+    },
+    "20": {
+      "summary": "O art. 20 trata dos vícios de qualidade nos serviços, facultando ao consumidor escolher entre reexecução, restituição atualizada da quantia paga ou abatimento proporcional do preço.",
+      "points": [
+        {
+          "title": "Alternativas do Consumidor (Sem Prazo de 30 Dias do Art. 18)",
+          "text": "Diferente dos vícios de produtos (art. 18, que dá 30 dias ao fornecedor para sanar), no vício de SERVIÇO o consumidor pode exigir IMEDIATAMENTE à sua escolha: I - reexecução sem custo; II - restituição imediata atualizada; ou III - abatimento proporcional."
+        },
+        {
+          "title": "Reexecução por Terceiro (§ 1º)",
+          "text": "A reexecução dos serviços pode ser confiada a terceiros devidamente capacitados, por conta e risco do fornecedor."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Pintura residencial mal executada",
+          "scenario": "Pintor contratado entrega paredes manchadas e fora do combinado.",
+          "application": "Pelo art. 20, o consumidor pode optar diretamente entre exigir reexecução sem custo, devolução do dinheiro pago (mais perdas e danos) ou abatimento no valor."
+        }
+      ],
+      "questions": [
+        {
+          "question": "No vício de prestação de serviço (art. 20), o fornecedor tem o prazo obrigatório de 30 dias para corrigir antes de o consumidor pedir o dinheiro de volta?",
+          "answer": "Não. O prazo de 30 dias para saneamento existe para vícios de PRODUTOS (art. 18, § 1º); nos serviços (art. 20), a escolha entre reexecução, restituição ou abatimento é imediata."
+        }
+      ]
+    },
+    "26": {
+      "summary": "O art. 26 fixa os prazos decadenciais para reclamar de vícios aparentes (30 dias para não duráveis; 90 dias para duráveis) e define quando a contagem se inicia nos vícios ocultos.",
+      "points": [
+        {
+          "title": "Prazos de Decadência",
+          "text": "30 dias: serviços e produtos NÃO duráveis (ex.: alimentos, lavanderia). 90 dias: serviços e produtos DURÁVEIS (ex.: geladeira, celular, reforma)."
+        },
+        {
+          "title": "Início da Contagem (Aparente x Oculto)",
+          "text": "Vício aparente (§ 1º): da entrega efetiva do produto ou término do serviço. Vício oculto (§ 3º): do momento em que ficar evidenciado o defeito."
+        },
+        {
+          "title": "Obstam a Decadência (§ 2º)",
+          "text": "Reclamação comprovada do consumidor perante o fornecedor até a resposta negativa inequívoca; e instauração de inquérito civil até seu encerramento."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Defeito oculto em eletrodoméstico após 4 meses",
+          "scenario": "Máquina de lavar apresenta defeito de fabricação oculto no 4º mês após a compra.",
+          "application": "Pelo art. 26, § 3º, o prazo decadencial de 90 dias só começa a correr no momento em que o defeito oculto se evidencia."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Qual o prazo decadencial para reclamar de vício aparente em um aparelho de televisão (produto durável)?",
+          "answer": "90 dias contados da entrega efetiva do produto (art. 26, II e § 1º)."
+        }
+      ]
+    },
+    "39": {
+      "summary": "O art. 39 apresenta rol exemplificativo de práticas abusivas proibidas ao fornecedor, como venda casada, envio de produto sem solicitação (amostra grátis) e elevação de preços sem justa causa.",
+      "points": [
+        {
+          "title": "Práticas Clássicas (Inc. I a IV)",
+          "text": "Venda casada (condicionar produto/serviço a outro ou a limite quantitativo sem justa causa); recusar venda a quem quer pagar à vista; enviar produto/serviço sem solicitação prévia (equipara-se a amostra grátis, sem dever de pagar — parágrafo único)."
+        },
+        {
+          "title": "Preços, Orçamento e Prazo (Inc. V, VI, X, XII)",
+          "text": "Exigir vantagem manifestamente excessiva; executar serviço sem prévio orçamento e autorização expressa; elevar preço sem justa causa; deixar de estipular prazo para cumprir obrigação."
+        },
+        {
+          "title": "Pegadinha de Prova",
+          "text": "Cartão de crédito enviado pelos Correios sem pedido do consumidor configura prática abusiva (art. 39, III e Súmula 532 STJ), gerando dano moral."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Cinema proibindo entrada com alimentos iguais comprados fora",
+          "scenario": "Cinema obriga o cliente a comprar pipoca e refrigerante exclusivamente na bomboniere interna.",
+          "application": "O STJ entende que proibir entrada com produtos similares adquiridos em outro local configura venda casada indireta vedada pelo art. 39, I."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Se uma loja enviar livro não solicitado para a casa do consumidor cobrando boleto se ele não devolver, o consumidor é obrigado a pagar ou devolver?",
+          "answer": "Não. Pelo art. 39, III e parágrafo único, produto ou serviço enviado sem solicitação prévia equipara-se a amostra grátis, inexistindo obrigação de pagamento."
+        }
+      ]
+    },
+    "49": {
+      "summary": "O art. 49 assegura o direito de arrependimento em 7 dias para compras realizadas fora do estabelecimento comercial (internet, telefone, domicílio), com devolução integral imediata.",
+      "points": [
+        {
+          "title": "Prazo e Termo Inicial",
+          "text": "7 dias corridos contados da assinatura do contrato OU do ato de recebimento do produto ou serviço."
+        },
+        {
+          "title": "Alcance e Devolução (Parágrafo único)",
+          "text": "Não precisa justificar o motivo da desistência; o consumidor tem direito à restituição imediata e atualizada de TODOS os valores pagos, inclusive frete de ida e custo de devolução."
+        },
+        {
+          "title": "Pegadinha de Prova",
+          "text": "O art. 49 NÃO se aplica a compras feitas presencialmente dentro da loja física (salvo se houver vício do produto ou política própria da loja)."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Compra online sem defeito",
+          "scenario": "Consumidor compra tênis em site e, 4 dias após a entrega, desiste simplesmente porque mudou de ideia.",
+          "application": "Dentro do prazo de 7 dias do recebimento (art. 49), exerce o direito de arrependimento imotivado e recebe 100% do valor pago, inclusive o frete."
+        }
+      ],
+      "questions": [
+        {
+          "question": "O direito de arrependimento de 7 dias (art. 49) vale para compra feita pessoalmente dentro do shopping?",
+          "answer": "Não. O art. 49 aplica-se exclusivamente quando a contratação ocorrer fora do estabelecimento comercial (internet, telefone, domicílio)."
+        }
+      ]
+    }
+  }
+}

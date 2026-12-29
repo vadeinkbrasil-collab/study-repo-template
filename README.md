@@ -6,11 +6,28 @@ Este diretório contém o repositório oficial de conteúdo didático consumido 
 study-repo-template/
 ├── study_manifest.json
 └── education/
+    ├── cdc.json
+    ├── clt.json
+    ├── codigo_civil.json
+    ├── codigo_penal.json
+    ├── codigo_processo_civil.json
+    ├── codigo_processo_penal.json
+    ├── codigo_transito.json
     └── constituicao_federal.json
 ```
 
+## Pacotes incluídos (82 artigos)
+- **CF/88** (`constituicao_federal.json`) — 12 artigos
+- **CLT** (`clt.json`) — 10 artigos
+- **Código Penal** (`codigo_penal.json`) — 10 artigos
+- **Código Civil** (`codigo_civil.json`) — 10 artigos
+- **CPC/15** (`codigo_processo_civil.json`) — 10 artigos
+- **CPP** (`codigo_processo_penal.json`) — 10 artigos
+- **CDC** (`cdc.json`) — 10 artigos
+- **CTB** (`codigo_transito.json`) — 10 artigos
+
 ## Schema de cada artigo (`education/<slug>.json`)
-Cada chave dentro de `"articles"` corresponde exatamente ao número do artigo retornado por `Storage.getArticleNumber` (ex.: `"1"`, `"5"`, `"37"`):
+Cada chave dentro de `"articles"` corresponde exatamente ao número do artigo retornado por `Storage.getArticleNumber` (ex.: `"1"`, `"5"`, `"58"`):
 
 - `summary`: resumo direto em 1 ou 2 frases.
 - `points`: lista de blocos `{ "title": "...", "text": "..." }`.
@@ -28,4 +45,4 @@ git commit -m "Atualiza pacotes de estudo"
 git push
 ```
 
-No Kindle (**↻ Atualizar Wi-Fi → 📚 Baixar pacotes de estudo**), o plugin já aponta por padrão para `https://github.com/vadeinkbrasil-collab/study-repo-template`.
+No Kindle (**↻ Atualizar Wi-Fi → Baixar pacotes de estudo (GitHub JSON)**), o plugin já aponta por padrão para `https://github.com/vadeinkbrasil-collab/study-repo-template`.

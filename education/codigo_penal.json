@@ -1,0 +1,307 @@
+{
+  "schema_version": 1,
+  "norm_id": "br:cp:1940",
+  "version": 1,
+  "articles": {
+    "1": {
+      "summary": "O art. 1º consagra o princípio da legalidade penal estrita (reserva legal e anterioridade): não há crime nem pena sem lei anterior que os defina.",
+      "points": [
+        {
+          "title": "Reserva Legal e Anterioridade",
+          "text": "Somente lei em sentido estrito (aprovada pelo Congresso Nacional) pode criar crimes e cominar penas; medida provisória não pode criar tipo penal incriminador."
+        },
+        {
+          "title": "Proibição de Analogia In Malam Partem",
+          "text": "A lei penal deve ser certa e taxativa, vedando-se o uso da analogia para criar crimes ou agravar penas em prejuízo do réu."
+        },
+        {
+          "title": "Pegadinha de Prova",
+          "text": "Não confunda legalidade com irretroatividade absoluta: a lei penal pode retroagir, desde que seja para BENEFICIAR o réu (CF art. 5º, XL e CP art. 2º)."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Conduta atípica praticada antes da lei nova",
+          "scenario": "Alguém pratica uma fraude digital em janeiro e apenas em março entra em vigor lei criminalizando aquela conduta.",
+          "application": "Pelo princípio da anterioridade (art. 1º do CP), o fato é atípico e não pode ser punido."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Medida Provisória pode instituir novo crime no ordenamento brasileiro?",
+          "answer": "Não. Pelo princípio da reserva legal (art. 1º do CP e art. 62, § 1º, I, 'b' da CF/88), matéria penal incriminadora depende de lei em sentido estrito."
+        }
+      ]
+    },
+    "14": {
+      "summary": "O art. 14 distingue o crime consumado do crime tentado (conatus) e fixa a regra de redução de pena na tentativa.",
+      "points": [
+        {
+          "title": "Consumação e Tentativa",
+          "text": "Consumado: reúne todos os elementos da definição legal. Tentado: iniciada a execução, não se consuma por circunstâncias alheias à vontade do agente."
+        },
+        {
+          "title": "Pena da Tentativa (Parágrafo único)",
+          "text": "Salvo disposição em contrário, pune-se a tentativa com a pena correspondente ao crime consumado, diminuída de 1/3 (um terço) a 2/3 (dois terços), proporcionalmente à proximidade da consumação."
+        },
+        {
+          "title": "Pegadinha de Prova",
+          "text": "Atos meramente preparatórios em regra não são puníveis (salvo quando constituírem crime autônomo). Além disso, se o agente desiste voluntariamente, aplica-se o art. 15, não o art. 14, II."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Disparo interrompido por terceiro",
+          "scenario": "Agente aponta arma e atira para matar a vítima, mas esta é socorrida prontamente e sobrevive.",
+          "application": "Iniciada a execução e frustrada a consumação por circunstância alheia à vontade do agente, responde por homicídio tentado (art. 121 c/c art. 14, II)."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Qual o critério adotado pelo juiz para escolher a fração de redução da tentativa entre 1/3 e 2/3?",
+          "answer": "Quanto mais próximo o agente chegou da consumação (iter criminis percorrido), menor a redução (1/3); quanto mais distante ficou da consumação, maior a redução (2/3)."
+        }
+      ]
+    },
+    "18": {
+      "summary": "O art. 18 conceitua o crime doloso (dolo direto e dolo eventual) e o crime culposo (imprudência, negligência ou imperícia), fixando a excepcionalidade da punição culposa.",
+      "points": [
+        {
+          "title": "Dolo Direto e Dolo Eventual (Inc. I)",
+          "text": "Dolo direto: o agente quis o resultado. Dolo eventual: o agente não quer diretamente, mas prevê o resultado e assume o risco de produzi-lo."
+        },
+        {
+          "title": "Culpa (Inc. II)",
+          "text": "O agente dá causa ao resultado por imprudência (agir precipitado), negligência (omissão de cuidado) ou imperícia (falta de aptidão técnica no exercício de arte/ofício/profissão)."
+        },
+        {
+          "title": "Excepcionalidade da Culpa (Parágrafo único)",
+          "text": "Salvo os casos expressos em lei, ninguém pode ser punido por fato previsto como crime senão quando o pratica dolosamente (ex.: não existe furto culposo)."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Dano simples acidental",
+          "scenario": "Um cliente esbarra acidentalmente em uma vitrine por descuido e quebra o vidro.",
+          "application": "Embora exista o crime de dano (art. 163), o CP não prevê modalidade culposa para ele; pelo art. 18, parágrafo único, há apenas responsabilidade civil, não crime."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Qual é a diferença entre culpa consciente e dolo eventual?",
+          "answer": "Na culpa consciente o agente prevê o resultado, mas acredita sinceramente que não ocorrerá (não assume o risco); no dolo eventual ele prevê e assume o risco ('se acontecer, tudo bem')."
+        }
+      ]
+    },
+    "23": {
+      "summary": "O art. 23 lista as 4 causas gerais excludentes de ilicitude (antijuridicidade) do Direito Penal brasileiro e prevê a punibilidade do excesso doloso ou culposo.",
+      "points": [
+        {
+          "title": "As 4 Excludentes de Ilicitude",
+          "text": "I - Estado de necessidade; II - Legítima defesa; III - Estrito cumprimento de dever legal; IV - Exercício regular de direito."
+        },
+        {
+          "title": "Excesso Punível (Parágrafo único)",
+          "text": "O agente que ultrapassar os limites da excludente responderá pelo excesso doloso ou culposo."
+        },
+        {
+          "title": "Pegadinha de Prova",
+          "text": "Mesmo quando não há crime pela excludente de ilicitude, o fato continua típico — apenas deixa de ser ilícito. E lembre que o estrito cumprimento de dever legal só vale para dever imposto por norma jurídica."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Prisão em flagrante por policial",
+          "scenario": "Policial imobiliza e conduz preso em flagrante autor de roubo, usando força estritamente necessária.",
+          "application": "O agente atua em estrito cumprimento de dever legal (art. 23, III), excluindo a ilicitude de eventual constrangimento."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Quem age em legítima defesa responde criminalmente se continuar agredindo o atacante depois que este já está imobilizado e sem oferecer perigo?",
+          "answer": "Sim. Pelo art. 23, parágrafo único, responderá pelo excesso doloso ou culposo."
+        }
+      ]
+    },
+    "25": {
+      "summary": "O art. 25 define a legítima defesa como a repulsa moderada, com meios necessários, a agressão injusta atual ou iminente a direito próprio ou de terceiro.",
+      "points": [
+        {
+          "title": "Requisitos Cumulativos",
+          "text": "Agressão injusta (humana), atual (acontecendo) ou iminente (prestes a acontecer — nunca passada/futura remota); defesa de direito próprio ou de outrem; uso moderado dos meios necessários."
+        },
+        {
+          "title": "Pacote Anticrime (Parágrafo único — Lei 13.964/2019)",
+          "text": "Observados todos os requisitos do caput, considera-se também em legítima defesa o agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém durante a prática de crimes."
+        },
+        {
+          "title": "Pegadinha de Prova (Legítima Defesa x Estado de Necessidade)",
+          "text": "Ataque de animal sem comando humano gera estado de necessidade (art. 24), não legítima defesa (que exige agressão injusta humana)."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Reação a agressão já encerrada",
+          "scenario": "Após o agressor ir embora, a vítima o procura horas depois e o fere.",
+          "application": "Não há legítima defesa (art. 25), pois a agressão não era atual nem iminente — trata-se de vingança/crime autônomo."
+        }
+      ],
+      "questions": [
+        {
+          "question": "É possível alegar legítima defesa para proteger bem jurídico de um terceiro desconhecido?",
+          "answer": "Sim. O art. 25 prevê expressamente a proteção 'a direito seu ou de outrem'."
+        }
+      ]
+    },
+    "121": {
+      "summary": "O art. 121 tipifica o homicídio simples (reclusão de 6 a 20 anos), privilegiado (redução de 1/6 a 1/3), qualificado e culposo.",
+      "points": [
+        {
+          "title": "Homicídio Privilegiado (§ 1º)",
+          "text": "Motivo de relevante valor social ou moral, ou domínio de violenta emoção logo em seguida a injusta provocação da vítima -> juiz pode reduzir a pena de 1/6 a 1/3."
+        },
+        {
+          "title": "Qualificadoras Clássicas (§ 2º)",
+          "text": "Paga/promessa de recompensa ou motivo torpe; motivo fútil; veneno, fogo, explosivo, asfixia, tortura; traição, emboscada, dissimulação; conexão teleológica/consequencial; contra agente de segurança pública; menosprezo à condição de mulher (observado feminicídio autônomo — art. 121-A)."
+        },
+        {
+          "title": "Pegadinha de Prova (Privilégio + Qualificadora)",
+          "text": "O homicídio privilegiado-qualificado é admitido pela jurisprudência apenas quando a qualificadora for de natureza OBJETIVA (meio/modo de execução), caso em que NÃO é crime hediondo."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Domínio de violenta emoção x mera influência",
+          "scenario": "Pai reage imediatamente ao presenciar agressão grave contra o filho.",
+          "application": "Se agir sob domínio de violenta emoção logo após injusta provocação, configura causa de diminuição (§ 1º); se apenas sob 'influência', é atenuante genérica do art. 65, III, 'c'."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Qual o requisito temporal exigido no § 1º para a redução pela violenta emoção?",
+          "answer": "Que a reação ocorra 'logo em seguida a injusta provocação da vítima', sob domínio de violenta emoção."
+        }
+      ]
+    },
+    "155": {
+      "summary": "O art. 155 tipifica o furto (subtração de coisa alheia móvel sem violência ou grave ameaça), com pena atual de reclusão de 1 a 6 anos e multa (Lei 15.397/2026).",
+      "points": [
+        {
+          "title": "Pena Base e Repouso Noturno (§ 1º)",
+          "text": "Furto simples: reclusão de 1 a 6 anos e multa (Lei 15.397/2026). Durante o repouso noturno, a pena aumenta-se de metade."
+        },
+        {
+          "title": "Furto Privilegiado (§ 2º)",
+          "text": "Criminoso primário + coisa de pequeno valor (até 1 salário mínimo na jurisprudência): juiz pode substituir reclusão por detenção, diminuir a pena de 1/3 a 2/3, ou aplicar somente multa."
+        },
+        {
+          "title": "Qualificadoras (§ 4º)",
+          "text": "Destruição/rompimento de obstáculo; abuso de confiança, fraude, escalada ou destreza; emprego de chave falsa; concurso de duas ou mais pessoas."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Arrebatar bolsa com puxão que lesiona a vítima",
+          "scenario": "Agente puxa bolsa com violência derrubando e machucando a vítima.",
+          "application": "Havendo violência contra a pessoa, afasta-se o furto (art. 155) e configura-se roubo (art. 157)."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Na consumação do furto segundo o STJ e STF (teoria da amotio/apprehensio), é necessária a posse mansa e pacífica do bem?",
+          "answer": "Não. Basta a inversão da posse da coisa, ainda que por breve espaço de tempo e seguida de perseguição imediata."
+        }
+      ]
+    },
+    "157": {
+      "summary": "O art. 157 define o roubo: subtração de coisa móvel alheia mediante grave ameaça, violência à pessoa ou redução à impossibilidade de resistência, com pena de 6 a 10 anos (Lei 15.397/2026).",
+      "points": [
+        {
+          "title": "Roubo Próprio x Roubo Impróprio (§ 1º)",
+          "text": "Próprio (caput): violência/ameaça ocorre antes ou durante a subtração. Impróprio (§ 1º): agente subtrai sem violência e, LOGO DEPOIS, emprega violência/grave ameaça para assegurar a impunidade ou a detenção da coisa."
+        },
+        {
+          "title": "Causas de Aumento (§§ 2º, 2º-A e 2º-B)",
+          "text": "Concurso de 2+ pessoas (+1/3 até 1/2); emprego de arma branca (+1/3 até 1/2); emprego de arma de fogo (+2/3); arma de fogo de uso restrito ou proibido (pena em dobro)."
+        },
+        {
+          "title": "Latrocínio (§ 3º, II)",
+          "text": "Se da violência resulta morte, a pena é de reclusão de 20 a 30 anos e multa (competência do juiz singular, não do Tribunal do Júri — Súmula 603 STF)."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Violência usada apenas na fuga",
+          "scenario": "Indivíduo furta celular da mesa de uma loja e, ao ser interceptado na porta pelo segurança, saca faca e o ameaça para fugir com o aparelho.",
+          "application": "Configura roubo impróprio (art. 157, § 1º), com a mesma pena do roubo próprio."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Qual órgão do Judiciário julga o crime de latrocínio (art. 157, § 3º, II)?",
+          "answer": "O juiz criminal singular (e não o Tribunal do Júri), pois o latrocínio é crime contra o patrimônio, não crime doloso contra a vida (Súmula 603 do STF)."
+        }
+      ]
+    },
+    "171": {
+      "summary": "O art. 171 tipifica o estelionato: obter vantagem ilícita em prejuízo alheio induzindo ou mantendo alguém em erro mediante fraude (pena de reclusão de 1 a 5 anos e multa).",
+      "points": [
+        {
+          "title": "Elementos do Estelionato",
+          "text": "Fraude (artifício/ardil) -> erro da vítima -> entrega espontânea do bem ou vantagem ilícita -> prejuízo alheio (duplo resultado: vantagem + prejuízo)."
+        },
+        {
+          "title": "Ação Penal Condicionada (§ 5º — Lei 13.964/2019)",
+          "text": "Em regra, procede-se mediante representação da vítima, EXCETO quando a vítima for a Administração Pública, criança/adolescente, pessoa com deficiência mental, maior de 70 anos ou incapaz."
+        },
+        {
+          "title": "Pegadinha de Prova (Fraude Eletrônica — § 2º-A)",
+          "text": "Estelionato praticado por meios eletrônicos (redes sociais, e-mail, ligação) tem pena específica mais severa de 4 a 8 anos de reclusão e multa."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Furto mediante fraude x Estelionato",
+          "scenario": "Criminoso se passa por atendente pelo WhatsApp e convence a vítima a fazer um PIX voluntariamente.",
+          "application": "A vítima entregou o valor enganada (erro): configura estelionato / fraude eletrônica (art. 171, § 2º-A), e não furto."
+        }
+      ],
+      "questions": [
+        {
+          "question": "O crime de estelionato contra vítima de 72 anos depende de representação para o Ministério Público oferecer denúncia?",
+          "answer": "Não. Pelo art. 171, § 5º, IV do CP, se a vítima for maior de 70 anos, a ação penal é pública incondicionada."
+        }
+      ]
+    },
+    "312": {
+      "summary": "O art. 312 tipifica o peculato (crime funcional próprio): apropriação ou desvio de bem público ou particular pelo funcionário público em razão do cargo (reclusão de 2 a 12 anos e multa).",
+      "points": [
+        {
+          "title": "Modalidades do Art. 312",
+          "text": "Peculato-apropriação (tem posse e fica com o bem); peculato-desvio (dá destino diverso); peculato-furto (§ 1º: não tem posse, mas subtrai ou concorre valendo-se da facilidade do cargo); peculato culposo (§ 2º)."
+        },
+        {
+          "title": "Extinção/Redução no Peculato Culposo (§ 3º)",
+          "text": "No peculato CULPOSO, a reparação do dano ANTES da sentença irrecorrível extingue a punibilidade; se posterior, reduz a pena pela metade."
+        },
+        {
+          "title": "Pegadinha de Prova",
+          "text": "O particular que participa conscientemente do peculato junto com o servidor responde pelo mesmo crime (art. 30 do CP — comunicabilidade das elementares)."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Reparação do dano no peculato doloso x culposo",
+          "scenario": "Servidor esquece sala aberta sem tranca (culpa), terceiro furta notebook público, e o servidor ressarce o prejuízo antes da sentença.",
+          "application": "Por se tratar de peculato culposo (§§ 2º e 3º), o ressarcimento antes da sentença irrecorrível extingue a punibilidade (no doloso, seria apenas arrependimento posterior, art. 16)."
+        }
+      ],
+      "questions": [
+        {
+          "question": "A reparação do dano antes da sentença extingue a punibilidade no peculato-apropriação (doloso)?",
+          "answer": "Não. A extinção da punibilidade prevista no art. 312, § 3º aplica-se exclusivamente ao peculato culposo (§ 2º)."
+        }
+      ]
+    }
+  }
+}

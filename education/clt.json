@@ -1,0 +1,339 @@
+{
+  "schema_version": 1,
+  "norm_id": "br:clt:1943",
+  "version": 1,
+  "articles": {
+    "2": {
+      "summary": "O art. 2º define o conceito legal de empregador (quem assume os riscos da atividade econômica, admite, assalaria e dirige a prestação de serviço) e disciplina a responsabilidade do grupo econômico.",
+      "points": [
+        {
+          "title": "Regra Geral e Alteridade",
+          "text": "É característica essencial do empregador assumir os riscos do empreendimento (princípio da alteridade), não podendo transferi-los ao empregado."
+        },
+        {
+          "title": "Empregador por Equiparação (§ 1º)",
+          "text": "Equiparam-se ao empregador profissionais liberais, instituições de beneficência, associações recreativas ou instituições sem fins lucrativos que admitam trabalhadores como empregados."
+        },
+        {
+          "title": "Grupo Econômico (§§ 2º e 3º)",
+          "text": "Empresas sob direção, controle ou administração de outra respondem solidariamente pelas obrigações trabalhistas. A mera identidade de sócios não caracteriza grupo econômico; exige interesse integrado, efetiva comunhão de interesses e atuação conjunta."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Prejuízo empresarial x salário",
+          "scenario": "Uma loja sofre queda de vendas no mês e pretende descontar parte do prejuízo do salário fixo dos vendedores.",
+          "application": "Ilegal pelo art. 2º: os riscos da atividade econômica pertencem exclusivamente ao empregador."
+        }
+      ],
+      "questions": [
+        {
+          "question": "A mera identidade de sócios entre duas empresas basta para configurar grupo econômico trabalhista?",
+          "answer": "Não. Pelo art. 2º, § 3º da CLT, além dos sócios comuns, é necessária a demonstração de interesse integrado, efetiva comunhão de interesses e atuação conjunta das empresas."
+        },
+        {
+          "question": "Qual o tipo de responsabilidade entre empresas de um mesmo grupo econômico?",
+          "answer": "Responsabilidade solidária (art. 2º, § 2º da CLT)."
+        }
+      ]
+    },
+    "3": {
+      "summary": "O art. 3º estabelece os cinco requisitos cumulativos da relação de emprego: pessoa física, pessoalidade, não eventualidade, subordinação e onerosidade.",
+      "points": [
+        {
+          "title": "5 Elementos (SHOPP / PE-NE-S-O)",
+          "text": "Pessoa física (nunca PJ), pessoalidade (intuitu personae), não eventualidade (habitualidade), subordinação jurídica (sob dependência/direção) e onerosidade (mediante salário)."
+        },
+        {
+          "title": "Proibição de Discriminação (Parágrafo único)",
+          "text": "Não há distinções relativas à espécie de emprego e à condição de trabalhador, nem entre trabalho intelectual, técnico e manual."
+        },
+        {
+          "title": "Pegadinha de Prova",
+          "text": "Subordinação é jurídica (poder diretivo do empregador), não exigindo dependência econômica exclusiva do trabalhador."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Autônomo x Empregado (Princípio da Primazia da Realidade)",
+          "scenario": "Um profissional emite notas como MEI, mas cumpre horários fixos, recebe ordens diárias de um gerente e não pode enviar substituto.",
+          "application": "Presentes os requisitos do art. 3º (especialmente pessoalidade e subordinação), reconhece-se o vínculo empregatício independentemente do rótulo contratual."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Uma pessoa jurídica pode figurar como empregada nos termos do art. 3º da CLT?",
+          "answer": "Não. O art. 3º exige expressamente que o empregado seja pessoa física."
+        },
+        {
+          "question": "O trabalho voluntário gratuito configura relação de emprego?",
+          "answer": "Não, pois falta o requisito da onerosidade ('mediante salário')."
+        }
+      ]
+    },
+    "7": {
+      "summary": "O art. 7º da CLT lista categorias historicamente excluídas da aplicação geral da CLT salvo disposição expressa em contrário (regra superada em grande parte por leis próprias e pela CF/88).",
+      "points": [
+        {
+          "title": "Domésticos e Rurais",
+          "text": "Empregados domésticos hoje seguem a LC 150/2015 (aplicando-se a CLT subsidiariamente); trabalhadores rurais seguem a Lei 5.889/1973 e a CF/88 art. 7º."
+        },
+        {
+          "title": "Servidores Estatutários",
+          "text": "Funcionários públicos da União, Estados e Municípios submetidos a regime estatutário próprio não se regem pela CLT."
+        },
+        {
+          "title": "Pegadinha de Prova",
+          "text": "Empregados de empresas públicas e sociedades de economia mista (ex.: Banco do Brasil, Correios) são celetistas, não estatutários."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Empregado doméstico e legislação aplicável",
+          "scenario": "Uma trabalhadora doméstica busca informações sobre FGTS e horas extras.",
+          "application": "Pelo art. 7º, 'a' da CLT combinado com a LC 150/2015, aplica-se prioritariamente a lei específica dos domésticos, e a CLT apenas de forma subsidiária."
+        }
+      ],
+      "questions": [
+        {
+          "question": "O art. 7º da CLT afasta a aplicação automática da CLT aos servidores públicos estatutários?",
+          "answer": "Sim (art. 7º, alíneas 'c' e 'd'), pois possuem regime estatutário próprio, salvo os celetistas da Administração."
+        }
+      ]
+    },
+    "58": {
+      "summary": "O art. 58 fixa a jornada normal de até 8 horas diárias, a tolerância de 5 minutos por batida (máximo 10 minutos/dia) e exclui o tempo de deslocamento casa-trabalho (horas in itinere).",
+      "points": [
+        {
+          "title": "Tolerância de Ponto (§ 1º)",
+          "text": "Não são descontadas nem contadas como extra variações no registro de ponto de até 5 minutos por marcação, observado o teto máximo de 10 minutos diários."
+        },
+        {
+          "title": "Fim das Horas In Itinere (§ 2º — Lei 13.467/2017)",
+          "text": "O tempo gasto pelo empregado da residência até a efetiva ocupação do posto de trabalho (e no retorno), inclusive em transporte fornecido pelo empregador, não integra a jornada."
+        },
+        {
+          "title": "Pegadinha de Prova (Súmula 366 TST)",
+          "text": "Ultrapassado o limite de 10 minutos diários, considera-se como extra a TOTALIDADE do tempo que exceder a jornada normal, e não apenas o que passar de 10 minutos."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Excesso na batida de ponto",
+          "scenario": "Carlos entra 6 minutos mais cedo e sai 6 minutos mais tarde (12 minutos de variação no dia).",
+          "application": "Como superou o teto de 10 minutos diários do art. 58, § 1º, todos os 12 minutos serão devidos como horas extras (Súmula 366 do TST)."
+        }
+      ],
+      "questions": [
+        {
+          "question": "O trajeto em ônibus fretado pela empresa para local de difícil acesso conta como tempo à disposição após a Reforma Trabalhista?",
+          "answer": "Não. Pelo art. 58, § 2º da CLT, o percurso residência-posto de trabalho, mesmo em transporte fornecido pelo empregador, não é computado na jornada."
+        },
+        {
+          "question": "Qual o limite de tolerância por batida de ponto e no total do dia?",
+          "answer": "Até 5 minutos em cada registro, observado o limite máximo de 10 minutos diários (art. 58, § 1º)."
+        }
+      ]
+    },
+    "59": {
+      "summary": "O art. 59 limita as horas extras a até 2 horas por dia, exige adicional mínimo de 50% e disciplina o banco de horas anual (por norma coletiva) e semestral (por acordo individual).",
+      "points": [
+        {
+          "title": "Limite e Adicional (§ 1º)",
+          "text": "Máximo de 2 horas extras diárias (por acordo individual escrito, convenção coletiva ou acordo coletivo), remuneradas com adicional de pelo menos 50% sobre a hora normal."
+        },
+        {
+          "title": "Banco de Horas (§§ 2º e 5º)",
+          "text": "Por acordo/convenção coletiva: compensação em até 1 ano. Por acordo individual escrito: compensação no prazo máximo de 6 meses. Compensação dentro do mesmo mês pode ser tácita ou escrita (§ 6º)."
+        },
+        {
+          "title": "Pegadinha de Prova (§ 3º)",
+          "text": "Se o contrato terminar antes da compensação integral das horas do banco, as horas não compensadas devem ser pagas como extras com o adicional devido sobre o valor da remuneração na data da rescisão."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Banco de horas por acordo individual",
+          "scenario": "Empregador e empregado assinam acordo individual prevendo compensação das horas extras em até 12 meses.",
+          "application": "Inválido no prazo de 12 meses: pelo art. 59, § 5º, o banco de horas por acordo individual escrito só pode ter prazo máximo de 6 meses (1 ano exige acordo ou convenção coletiva)."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Qual o prazo máximo para compensação no banco de horas pactuado por acordo individual escrito?",
+          "answer": "6 meses (art. 59, § 5º da CLT). Para prazo de até 1 ano exige-se acordo ou convenção coletiva (§ 2º)."
+        },
+        {
+          "question": "Qual é o adicional mínimo constitucional e celetista da hora extra?",
+          "answer": "Pelo menos 50% superior à hora normal (art. 59, § 1º da CLT)."
+        }
+      ]
+    },
+    "71": {
+      "summary": "O art. 71 garante o intervalo intrajornada (1h a 2h para jornadas acima de 6h; 15min para jornadas entre 4h e 6h) e define a indenização pela sua supressão.",
+      "points": [
+        {
+          "title": "Duração do Intervalo",
+          "text": "Jornada > 6h: intervalo de 1h a 2h (salvo redução por acordo/convenção coletiva respeitado o mínimo de 30min — art. 611-A, III). Jornada > 4h até 6h: 15 minutos obrigatórios. Até 4h: sem intervalo obrigatório."
+        },
+        {
+          "title": "Natureza Não Computada (§ 2º)",
+          "text": "Os intervalos de descanso não são computados na duração do trabalho."
+        },
+        {
+          "title": "Supressão Parcial (§ 4º — Lei 13.467/2017)",
+          "text": "A não concessão ou concessão parcial implica pagamento apenas do período suprimido (não mais da hora cheia), com acréscimo de 50%, possuindo natureza indenizatória."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Intervalo reduzido de 1h para 40min sem norma coletiva",
+          "scenario": "Em jornada de 8h diárias, o empregado goza apenas 40 minutos de almoço por imposição da empresa.",
+          "application": "Pelo art. 71, § 4º, é devido o pagamento indenizatório apenas dos 20 minutos suprimidos, com acréscimo de 50%."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Após a Reforma Trabalhista, a supressão de 20 minutos de um intervalo de 1 hora gera pagamento de 1 hora inteira?",
+          "answer": "Não. Pelo art. 71, § 4º, paga-se apenas o período suprimido (20 minutos) com acréscimo de 50%, com natureza indenizatória."
+        },
+        {
+          "question": "Em jornada diária de 5 horas corridas, qual o intervalo intrajornada obrigatório?",
+          "answer": "15 minutos obrigatórios (art. 71, § 1º da CLT)."
+        }
+      ]
+    },
+    "130": {
+      "summary": "O art. 130 define a duração proporcional das férias anuais conforme o número de faltas injustificadas do empregado no período aquisitivo de 12 meses.",
+      "points": [
+        {
+          "title": "Tabela de Proporcionalidade",
+          "text": "Até 5 faltas: 30 dias; 6 a 14 faltas: 24 dias; 15 a 23 faltas: 18 dias; 24 a 32 faltas: 12 dias. Acima de 32 faltas injustificadas no período aquisitivo, perde o direito às férias."
+        },
+        {
+          "title": "Proibição de Desconto Direto (§ 1º)",
+          "text": "É vedado descontar diretamente do período de férias as faltas ao serviço (aplica-se apenas a tabela proporcional sobre faltas injustificadas)."
+        },
+        {
+          "title": "Pegadinha de Prova",
+          "text": "Faltas justificadas (atestados, licenças legais do art. 473) NÃO reduzem o número de dias de férias."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Cálculo com 10 faltas injustificadas",
+          "scenario": "Um empregado faltou sem justificativa por 10 dias durante seu período aquisitivo.",
+          "application": "Enquadrando-se na faixa de 6 a 14 faltas (art. 130, II), terá direito a 24 dias corridos de férias."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Com quantas faltas injustificadas no período aquisitivo o empregado ainda garante 30 dias corridos de férias?",
+          "answer": "Com até 5 faltas injustificadas (art. 130, I da CLT)."
+        },
+        {
+          "question": "Quantos dias de férias tem o empregado que acumulou 25 faltas injustificadas no ano?",
+          "answer": "12 dias corridos (faixa de 24 a 32 faltas — art. 130, IV da CLT)."
+        }
+      ]
+    },
+    "477": {
+      "summary": "O art. 477 regula o pagamento das verbas rescisórias e a entrega dos documentos na extinção do contrato de trabalho, unificando o prazo em até 10 dias contados do término do contrato.",
+      "points": [
+        {
+          "title": "Prazo Único de 10 Dias (§ 6º)",
+          "text": "Independentemente de o aviso prévio ser trabalhado ou indenizado, a entrega dos documentos e o pagamento das verbas rescisórias devem ocorrer em até 10 dias contados do término do contrato."
+        },
+        {
+          "title": "Multa por Atraso (§ 8º)",
+          "text": "A inobservância do prazo sujeita o empregador à multa em favor do empregado em valor equivalente ao seu salário, salvo quando o próprio trabalhador der causa à mora."
+        },
+        {
+          "title": "Fim da Homologação Sindical (§ 1º revogado)",
+          "text": "A Lei 13.467/2017 revogou a exigência de homologação da rescisão no sindicato para contratos com mais de 1 ano."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Aviso prévio trabalhado e prazo de quitação",
+          "scenario": "Empregado cumpre aviso prévio trabalhado até o dia 10 e a empresa paga as verbas rescisórias no dia 18.",
+          "application": "Pagamento regular: pelo art. 477, § 6º, o prazo de até 10 dias conta-se do término do contrato em qualquer modalidade."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Qual é o prazo atual para pagamento das verbas rescisórias no aviso prévio trabalhado e no indenizado?",
+          "answer": "Até 10 dias contados a partir do término do contrato, para ambos os casos (art. 477, § 6º da CLT)."
+        },
+        {
+          "question": "Qual a penalidade prevista no art. 477, § 8º quando o empregador atrasa o pagamento da rescisão sem culpa do empregado?",
+          "answer": "Multa em favor do empregado equivalente ao valor de um salário seu."
+        }
+      ]
+    },
+    "482": {
+      "summary": "O art. 482 enumera taxativamente as faltas graves praticadas pelo empregado que autorizam a dispensa por justa causa pelo empregador.",
+      "points": [
+        {
+          "title": "Exemplos Clássicos (Alíneas 'a' a 'm')",
+          "text": "Ato de improbidade (desonestidade patrimonial); incontinência de conduta ou mau procedimento; desídia (negligência reiterada); embriaguez habitual ou em serviço; indisciplina ou insubordinação; abandono de emprego."
+        },
+        {
+          "title": "Perda da Habilitação (Alínea 'm' — Lei 13.467/2017)",
+          "text": "Perda da habilitação ou dos requisitos estabelecidos em lei para o exercício da profissão, em decorrência de conduta dolosa do empregado (ex.: motorista que tem CNH cassada por dolo)."
+        },
+        {
+          "title": "Pegadinha de Prova (Indisciplina x Insubordinação)",
+          "text": "Indisciplina é descumprimento de ordem GERAL da empresa (regulamento interno); insubordinação é descumprimento de ordem ESPECÍFICA e direta de superior hierárquico."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Desonestidade com reembolso de despesas",
+          "scenario": "Empregado apresenta notas fiscais adulteradas para receber reembolso de viagem pela empresa.",
+          "application": "Configura ato de improbidade (art. 482, 'a'), autorizando justa causa imediata."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Qual a diferença entre indisciplina e insubordinação no art. 482, 'h' da CLT?",
+          "answer": "Indisciplina é violação de norma geral da empresa (ex.: regulamento interno); insubordinação é desobediência a ordem pessoal/específica de superior hierárquico."
+        },
+        {
+          "question": "A condenação criminal com suspensão condicional da pena (sursis) gera justa causa?",
+          "answer": "Não. Pelo art. 482, 'd', a condenação criminal transitada em julgado só autoriza justa causa quando NÃO houver suspensão da execução da pena."
+        }
+      ]
+    },
+    "483": {
+      "summary": "O art. 483 prevê as hipóteses de rescisão indireta (a 'justa causa do empregador'), permitindo ao empregado encerrar o vínculo e receber todas as verbas de uma dispensa sem justa causa.",
+      "points": [
+        {
+          "title": "Principais Faltas Graves do Empregador",
+          "text": "Exigência de serviços superiores às forças, defesos por lei ou alheios ao contrato; rigor excessivo; perigo manifesto de mal considerável; descumprimento das obrigações contratuais (ex.: atraso reiterado de salário/FGTS); ofensa moral ou física."
+        },
+        {
+          "title": "Permanência no Emprego durante a Ação (§ 3º)",
+          "text": "Nos casos de descumprimento de obrigações do contrato (alínea 'd') e redução de trabalho por peça/tarefa ('g'), o empregado pode optar por permanecer ou não no serviço até decisão final do processo."
+        },
+        {
+          "title": "Pegadinha de Prova",
+          "text": "Na rescisão indireta reconhecida, o empregado recebe aviso prévio indenizado, multa de 40% do FGTS, saque do FGTS e guias de seguro-desemprego, exatamente como na dispensa imotivada."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Atraso contumaz de salários e ausência de depósitos de FGTS",
+          "scenario": "Empresa deixa de recolher o FGTS por 10 meses e atrasa salários reiteradamente.",
+          "application": "Caracteriza descumprimento de obrigações contratuais (art. 483, 'd'), ensejando rescisão indireta por iniciativa do empregado."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Se o empregador exigir atividade proibida por lei, qual instituto trabalhista o empregado pode acionar?",
+          "answer": "Rescisão indireta do contrato de trabalho com base no art. 483, 'a' da CLT, pleiteando as verbas rescisórias integrais."
+        }
+      ]
+    }
+  }
+}

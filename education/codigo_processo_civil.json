@@ -1,0 +1,307 @@
+{
+  "schema_version": 1,
+  "norm_id": "br:cpc:2015",
+  "version": 1,
+  "articles": {
+    "1": {
+      "summary": "O art. 1º consagra a constitucionalização do processo civil: todo o CPC deve ser ordenado, disciplinado e interpretado conforme os valores e normas fundamentais da Constituição Federal.",
+      "points": [
+        {
+          "title": "Modelo Constitucional do Processo",
+          "text": "Devido processo legal, contraditório substancial (vedação à decisão-surpresa — arts. 9º e 10), isonomia, duração razoável e fundamentação adequada (art. 489, § 1º) prevalecem sobre formalismos vazios."
+        },
+        {
+          "title": "Primazia do Mérito (Art. 4º)",
+          "text": "As partes têm o direito de obter em prazo razoável a solução integral do mérito, incluída a atividade satisfativa."
+        },
+        {
+          "title": "Pegadinha de Prova",
+          "text": "O CPC/2015 coloca as normas fundamentais (arts. 1º a 12) como vetor interpretativo obrigatório de todo o processo civil, inclusive procedimentos especiais."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Correção de vício sanável em recurso",
+          "scenario": "Parte comete pequeno erro formal no preparo recursal sem má-fé.",
+          "application": "À luz do art. 1º (e arts. 4º e 1.007), o juiz/tribunal deve intimar para correção em vez de extinguir imediatamente sem mérito."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Qual o papel da Constituição na aplicação das regras procedimentais segundo o art. 1º do CPC/2015?",
+          "answer": "O processo civil será ordenado, disciplinado e interpretado conforme os valores e as normas fundamentais estabelecidos na Constituição da República."
+        }
+      ]
+    },
+    "17": {
+      "summary": "O art. 17 estabelece as duas condições da ação mantidas pelo CPC/2015: interesse de agir (necessidade + adequação) e legitimidade (ordinária ou extraordinária).",
+      "points": [
+        {
+          "title": "Fim da 'Possibilidade Jurídica do Pedido'",
+          "text": "O CPC/2015 deixou de listar a possibilidade jurídica do pedido como condição autônoma da ação — hoje essa análise integra o próprio mérito."
+        },
+        {
+          "title": "Interesse Processual e Legitimidade",
+          "text": "Interesse exige necessidade e utilidade da via jurisdicional; legitimidade refere-se à pertinência subjetiva para figurar no polo ativo ou passivo."
+        },
+        {
+          "title": "Consequência da Ausência (Art. 485, VI)",
+          "text": "Faltando interesse ou legitimidade, o juiz extingue o processo SEM resolução do mérito."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Pedido de dívida prescrita ou aposta",
+          "scenario": "Autor ingressa com ação cobrando dívida de jogo não autorizado.",
+          "application": "Pelo art. 17 (que suprimiu a possibilidade jurídica do pedido como condição autônoma), o juiz analisa o pedido e julga IMPROCEDENTE o mérito (art. 487, I), formando coisa julgada material."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Quais são as condições para postular em juízo previstas expressamente no art. 17 do CPC/2015?",
+          "answer": "Interesse e legitimidade (a antiga 'possibilidade jurídica do pedido' foi deslocada para o mérito)."
+        }
+      ]
+    },
+    "139": {
+      "summary": "O art. 139 lista os poderes-deveres do juiz na direção do processo, incluindo a igualdade, duração razoável, prevenção de atos atentatórios e medidas atípicas coercitivas/indutivas (inc. IV).",
+      "points": [
+        {
+          "title": "Medidas Executivas Atípicas (Inc. IV)",
+          "text": "O juiz pode determinar medidas indutivas, coercitivas, mandamentais ou sub-rogatórias necessárias ao cumprimento da ordem judicial, inclusive nas ações pecuniárias (STF ADI 5941 validou suspensão de CNH/passaporte com proporcionalidade)."
+        },
+        {
+          "title": "Dilação de Prazos e Ordem de Provas (Inc. VI)",
+          "text": "Pode dilatar (ampliar) prazos processuais e alterar a ordem de produção de provas para adequá-las ao conflito."
+        },
+        {
+          "title": "Pegadinha de Prova (Prazo Peremptório)",
+          "text": "Pelo parágrafo único do art. 139, a dilação de prazos pelo juiz (inc. VI) só pode ser determinada ANTES de encerrado o prazo regular!"
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ampliação judicial de prazo para contestar causa complexa",
+          "scenario": "Réu pede dilação de prazo antes do vencimento em ação com milhares de documentos.",
+          "application": "O juiz pode dilatar o prazo com base no art. 139, VI e parágrafo único, desde que requerido e deferido antes de escoado o prazo original."
+        }
+      ],
+      "questions": [
+        {
+          "question": "O juiz pode dilatar um prazo processual com base no art. 139, VI depois que o prazo já venceu?",
+          "answer": "Não. O parágrafo único do art. 139 determina que a dilação de prazos só pode ser determinada antes de encerrado o prazo regular."
+        }
+      ]
+    },
+    "190": {
+      "summary": "O art. 190 consagra a cláusula geral de negociação processual atípica: em direitos que admitam autocomposição, partes plenamente capazes podem pactuar mudanças no procedimento e nos ônus/poderes processuais.",
+      "points": [
+        {
+          "title": "Requisitos do Negócio Jurídico Processual (NJP)",
+          "text": "1) Direito que admita autocomposição; 2) Partes plenamente capazes; 3) Pode ocorrer antes (cláusula contratual) ou durante o processo."
+        },
+        {
+          "title": "Controle pelo Juiz (Parágrafo único)",
+          "text": "O juiz só pode recusar aplicação de ofício ou a requerimento em casos de: nulidade, inserção abusiva em contrato de adesão ou parte em manifesta situação de vulnerabilidade."
+        },
+        {
+          "title": "Pegadinha de Prova",
+          "text": "Em regra, os negócios processuais do art. 190 têm eficácia IMEDIATA e independem de homologação judicial (salvo exceções específicas, como calendário processual do art. 191, que vincula juiz e partes)."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Acordo sobre dispensa de perícia ou ampliação de prazos",
+          "scenario": "Duas empresas capazes convencionam em contrato que eventual ação judicial terá prazo de contestação de 30 dias.",
+          "application": "Convenção processual válida pelo art. 190, devendo o juiz respeitá-la salvo nulidade ou vulnerabilidade manifesta."
+        }
+      ],
+      "questions": [
+        {
+          "question": "O negócio jurídico processual firmado pelas partes no art. 190 depende de concordância prévia do juiz para ter validade?",
+          "answer": "Não. Pelo art. 190 e art. 200, produz efeitos desde logo; o juiz só recusa aplicação se houver nulidade, abusividade em contrato de adesão ou manifesta vulnerabilidade."
+        }
+      ]
+    },
+    "294": {
+      "summary": "O art. 294 divide o gênero tutela provisória em tutela de urgência (cautelar ou antecipada) e tutela da evidência, podendo a de urgência ser antecedente ou incidental.",
+      "points": [
+        {
+          "title": "Divisão Estrutural do CPC/2015",
+          "text": "Tutela Provisória (gênero) = Tutela de Urgência (exige periculum in mora) OU Tutela da Evidência (dispensa urgência — art. 311)."
+        },
+        {
+          "title": "Tutela Antecipada x Cautelar",
+          "text": "Antecipada: satisfativa (entrega o próprio bem da vida pretendido). Cautelar: assecuratória (protege o resultado útil do processo, ex.: arresto, sequestro)."
+        },
+        {
+          "title": "Pegadinha de Prova",
+          "text": "Apenas a tutela de URGÊNCIA pode ser requerida em caráter antecedente; a tutela da EVIDÊNCIA é sempre incidental (pressupõe petição inicial completa)."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Fornecimento imediato de medicamento x bloqueio de bem",
+          "scenario": "Paciente pede cirurgia urgente (satisfativa) vs. credor pede arresto de veículo para não sumir (assecuratória).",
+          "application": "A cirurgia é tutela provisória de urgência antecipada; o arresto é tutela provisória de urgência cautelar (art. 294, parágrafo único)."
+        }
+      ],
+      "questions": [
+        {
+          "question": "A tutela provisória da evidência depende da comprovação de perigo de dano ou urgência?",
+          "answer": "Não. Pelo art. 294 c/c art. 311 do CPC, a tutela da evidência independe da demonstração de perigo de dano ou de risco ao resultado útil do processo."
+        }
+      ]
+    },
+    "300": {
+      "summary": "O art. 300 estabelece os requisitos cumulativos da tutela de urgência: probabilidade do direito (fumus boni iuris) e perigo de dano ou risco ao resultado útil do processo (periculum in mora).",
+      "points": [
+        {
+          "title": "Requisitos Positivos (Caput)",
+          "text": "1) Elementos que evidenciem a probabilidade do direito; E 2) Perigo de dano ou risco ao resultado útil do processo."
+        },
+        {
+          "title": "Requisito Negativo (§ 3º — Irreversibilidade)",
+          "text": "A tutela de urgência de natureza ANTECIPADA não será concedida quando houver perigo de irreversibilidade dos efeitos da decisão (salvo irreversibilidade recíproca com direito fundamental prevalecente)."
+        },
+        {
+          "title": "Caução (§ 1º)",
+          "text": "O juiz pode exigir caução real ou fidejussória idônea, podendo dispensá-la se a parte economicamente hipossuficiente não puder oferecê-la."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Urgência médica x irreversibilidade recíproca",
+          "scenario": "Paciente em risco de morte pede internação urgente em UTI pelo plano de saúde.",
+          "application": "Presentes probabilidade do direito e perigo de dano (art. 300); embora o custo do tratamento seja financeiramente irreversível, a morte do paciente seria mais grave (mitigação do § 3º)."
+        }
+      ],
+      "questions": [
+        {
+          "question": "O requisito negativo do perigo de irreversibilidade (art. 300, § 3º) aplica-se literalmente à tutela cautelar?",
+          "answer": "Não. O texto do art. 300, § 3º refere-se expressamente à tutela de urgência de natureza ANTECIPADA (pois a cautelar apenas conserva o estado das coisas)."
+        }
+      ]
+    },
+    "319": {
+      "summary": "O art. 319 enumera os 7 requisitos formais da petição inicial e traz regras de aproveitamento processual para evitar o indeferimento por mera falta de dados do réu.",
+      "points": [
+        {
+          "title": "Os 7 Incisos da Inicial",
+          "text": "I - Juízo; II - qualificação das partes (inclusive união estável e e-mail); III - fatos e fundamentos jurídicos (causa de pedir); IV - pedido e especificações; V - valor da causa; VI - provas; VII - opção pela audiência de conciliação/mediação."
+        },
+        {
+          "title": "Regra Protetiva (§§ 1º a 3º)",
+          "text": "Se não tiver dados do inc. II, o autor pode requerer diligências ao juiz (§ 1º), e a inicial NÃO será indeferida se for possível citar o réu (§ 2º) ou se a obtenção tornar impossível/excessivamente oneroso o acesso à justiça (§ 3º)."
+        },
+        {
+          "title": "Emenda (Art. 321)",
+          "text": "Antes de indeferir por defeito sanável, o juiz DEVE intimar o autor para emendar ou completar a inicial em 15 dias."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Inicial sem CPF do réu",
+          "scenario": "Vítima de colisão de trânsito conhece apenas o nome completo, placa e endereço do motorista réu, mas não sabe o CPF.",
+          "application": "Pelo art. 319, §§ 1º e 2º, a petição inicial não pode ser indeferida: o juiz pode realizar pesquisa via sistemas conveniados e promover a citação."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Qual o prazo dado pelo art. 321 para o autor emendar a petição inicial que desatender ao art. 319?",
+          "answer": "15 dias (indicando o juiz com precisão o que deve ser corrigido ou completado)."
+        }
+      ]
+    },
+    "334": {
+      "summary": "O art. 334 torna obrigatória, como regra geral, a designação de audiência de conciliação ou mediação no início do procedimento comum, só dispensada se AMBAS as partes manifestarem desinteresse.",
+      "points": [
+        {
+          "title": "Prazos da Audiência (Caput)",
+          "text": "Designada com antecedência mínima de 30 dias, devendo o réu ser citado com pelo menos 20 dias de antecedência."
+        },
+        {
+          "title": "Quando NÃO se realiza (§ 4º)",
+          "text": "I - Se AMBAS as partes manifestarem expressamente desinteresse (autor na inicial; réu por petição com 10 dias de antecedência da audiência — § 5º); ou II - quando não se admitir autocomposição."
+        },
+        {
+          "title": "Multa por Ausência Injustificada (§ 8º)",
+          "text": "O não comparecimento injustificado é ato atentatório à dignidade da justiça, sancionado com multa de até 2% da vantagem econômica pretendida ou do valor da causa, revertida à União ou Estado."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Só o autor dispensa a audiência na inicial",
+          "scenario": "Na petição inicial, o autor afirma que não quer conciliação, mas o réu silencia ou manifesta interesse.",
+          "application": "A audiência SERÁ realizada: pelo art. 334, § 4º, I, é necessário que AMBAS as partes manifestem desinteresse expresso."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Com quantos dias de antecedência da audiência o réu deve protocolar seu pedido de cancelamento da conciliação?",
+          "answer": "Com pelo menos 10 dias de antecedência, contados da data da audiência (art. 334, § 5º do CPC)."
+        }
+      ]
+    },
+    "373": {
+      "summary": "O art. 373 mantém a distribuição estática do ônus da prova (autor: fato constitutivo; réu: fato impeditivo, modificativo ou extintivo) e inova ao positivar a distribuição dinâmica pelo juiz (§ 1º).",
+      "points": [
+        {
+          "title": "Regra Estática (Caput)",
+          "text": "Autor prova fato constitutivo do seu direito; réu prova fato impeditivo, modificativo ou extintivo do direito do autor."
+        },
+        {
+          "title": "Distribuição Dinâmica (§§ 1º e 2º)",
+          "text": "Diante de peculiaridades ligadas à impossibilidade/excessiva dificuldade de provar ou à maior facilidade da parte contrária, o juiz pode redistribuir o ônus por decisão fundamentada, dando oportunidade à parte para produzir a prova (vedada a 'prova diabólica')."
+        },
+        {
+          "title": "Convenção das Partes (§ 3º)",
+          "text": "As partes podem convencionar distribuição diversa do ônus da prova, salvo sobre direito indisponível ou se tornar excessivamente difícil o exercício do direito."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Prontuário médico exclusivo do hospital",
+          "scenario": "Paciente alega falha em cirurgia, mas todo o histórico técnico interno ficou arquivado apenas no sistema do hospital.",
+          "application": "Pela maior facilidade de obtenção da prova pela parte contrária (art. 373, § 1º), o juiz pode atribuir ao hospital o ônus de apresentar os registros."
+        }
+      ],
+      "questions": [
+        {
+          "question": "O juiz pode aplicar a distribuição dinâmica do ônus da prova (art. 373, § 1º) diretamente apenas na sentença, sem aviso prévio?",
+          "answer": "Não. O § 1º exige decisão fundamentada prévia, garantindo à parte a oportunidade de se desincumbir do ônus que lhe foi atribuído (regra de instrução)."
+        }
+      ]
+    },
+    "485": {
+      "summary": "O art. 485 elenca as 10 hipóteses de sentença terminativa (extinção do processo SEM resolução do mérito), que gera apenas coisa julgada formal.",
+      "points": [
+        {
+          "title": "Hipóteses Mais Cobradas",
+          "text": "Indeferimento da inicial (I); abandono bilateral por >1 ano (II) ou do autor por >30 dias (III); ausência de pressupostos processuais (IV); perempção, litispendência ou coisa julgada (V); falta de legitimidade ou interesse (VI); convenção de arbitragem (VII); desistência (VIII)."
+        },
+        {
+          "title": "Intimação Pessoal no Abandono (§ 1º)",
+          "text": "Nos casos dos incisos II e III, exige-se prévia intimação PESSOAL da parte (não basta só no nome do advogado) para suprir a falta em 5 dias."
+        },
+        {
+          "title": "Desistência Após Contestação (§ 4º)",
+          "text": "Oferecida a contestação, o autor NÃO poderá desistir da ação sem o consentimento do réu."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Desistência unilateral após defesa do réu",
+          "scenario": "Réu já contestou o processo e o autor protocola pedido de desistência para tentar ajuizar em outra vara.",
+          "application": "Pelo art. 485, § 4º, o juiz só pode homologar a desistência após o consentimento expresso do réu."
+        }
+      ],
+      "questions": [
+        {
+          "question": "O juiz pode reconhecer de ofício a existência de convenção de arbitragem (art. 485, VII)?",
+          "answer": "Não! Pelo art. 337, § 5º do CPC, a convenção de arbitragem depende de alegação do réu em preliminar de contestação (ao contrário da litispendência e coisa julgada, que são cognoscíveis de ofício)."
+        }
+      ]
+    }
+  }
+}

@@ -3,6 +3,62 @@
   "updated_at": "2026-12-29",
   "packs": [
     {
+      "norm_id": "br:cdc:1990",
+      "slug": "cdc",
+      "title": "CDC (8078)",
+      "version": 1,
+      "article_count": 10,
+      "url": "education/cdc.json"
+    },
+    {
+      "norm_id": "br:clt:1943",
+      "slug": "clt",
+      "title": "CLT (5452)",
+      "version": 1,
+      "article_count": 10,
+      "url": "education/clt.json"
+    },
+    {
+      "norm_id": "br:cc:2002",
+      "slug": "codigo_civil",
+      "title": "Código Civil (10406)",
+      "version": 1,
+      "article_count": 10,
+      "url": "education/codigo_civil.json"
+    },
+    {
+      "norm_id": "br:cp:1940",
+      "slug": "codigo_penal",
+      "title": "Código Penal (2848)",
+      "version": 1,
+      "article_count": 10,
+      "url": "education/codigo_penal.json"
+    },
+    {
+      "norm_id": "br:cpc:2015",
+      "slug": "codigo_processo_civil",
+      "title": "Processo Civil (13105)",
+      "version": 1,
+      "article_count": 10,
+      "url": "education/codigo_processo_civil.json"
+    },
+    {
+      "norm_id": "br:cpp:1941",
+      "slug": "codigo_processo_penal",
+      "title": "Processo Penal (3689)",
+      "version": 1,
+      "article_count": 10,
+      "url": "education/codigo_processo_penal.json"
+    },
+    {
+      "norm_id": "br:ctb:1997",
+      "slug": "codigo_transito",
+      "title": "Código de Trânsito (9503)",
+      "version": 1,
+      "article_count": 10,
+      "url": "education/codigo_transito.json"
+    },
+    {
       "norm_id": "br:cf:1988",
       "slug": "constituicao_federal",
       "title": "Constituição Federal (CF/1988)",
