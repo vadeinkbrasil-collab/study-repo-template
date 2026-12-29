@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-29",
+  "packs": [
+    {
+      "norm_id": "br:cf:1988",
+      "slug": "constituicao_federal",
+      "title": "Constituição Federal (CF/88)",
+      "version": 1,
+      "article_count": 2,
+      "url": "education/constituicao_federal.json"
+    }
+  ]
+}
