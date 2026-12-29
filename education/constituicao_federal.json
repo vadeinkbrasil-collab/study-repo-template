@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "norm_id": "br:cf:1988",
-  "version": 1,
+  "version": 2,
   "articles": {
     "1": {
       "summary": "O art. 1º define o Brasil como uma República Federativa (Estado Democrático de Direito) e lista os 5 fundamentos do Estado (mnemônico SO-CI-DI-VA-PLU).",
@@ -29,41 +29,390 @@
       "questions": [
         {
           "question": "Segundo o parágrafo único do art. 1º, de quem emana todo o poder e como ele é exercido?",
-          "answer": "Todo o poder emana do povo, que o exerce por meio de representantes eleitos ou diretamente, nos termos da Constituição."
+          "answer": "Todo o poder emana do povo, que o exerce por meio de representantes eleitos (democracia indireta) ou diretamente (plebiscito, referendo e iniciativa popular), nos termos da Constituição."
         },
         {
           "question": "A forma federativa brasileira admite o direito de secessão (separação) de um Estado-membro?",
-          "answer": "Não. O caput do art. 1º estabelece que a federação é formada pela união indissolúvel dos Estados, Municípios e do Distrito Federal."
+          "answer": "Não. O caput do art. 1º estabelece expressamente que a República Federativa do Brasil é formada pela união indissolúvel dos Estados, Municípios e do Distrito Federal."
+        }
+      ]
+    },
+    "2": {
+      "summary": "O art. 2º consagra o princípio da separação dos Poderes da União — Legislativo, Executivo e Judiciário — estabelecendo que são independentes e harmônicos entre si.",
+      "points": [
+        {
+          "title": "Regra Geral (Tripartição de Poderes)",
+          "text": "São Poderes da União o Legislativo, o Executivo e o Judiciário. O Ministério Público e o TCU exercem funções essenciais/auxiliares, mas não são um quarto Poder."
+        },
+        {
+          "title": "Independência e Harmonia (Freios e Contrapesos)",
+          "text": "Cada Poder exerce sua função típica (legislar, administrar, julgar) com autonomia orgânica, mas sofre controles recíprocos (ex.: veto presidencial, controle de constitucionalidade, sabatina)."
+        },
+        {
+          "title": "Pegadinha de Prova",
+          "text": "O art. 2º menciona apenas Poderes da União (o Município possui Legislativo e Executivo, sem Judiciário próprio). Além disso, a separação dos Poderes é cláusula pétrea (art. 60, § 4º, III)."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Funções atípicas dos Poderes",
+          "scenario": "O Senado Federal julga o Presidente da República em processo de crime de responsabilidade (impeachment).",
+          "application": "Embora a função típica do Legislativo seja legislar e fiscalizar, o Senado exerce função atípica jurisdicional prevista na própria Constituição, concretizando o sistema de freios e contrapesos."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Os Poderes previstos no art. 2º são subordinados entre si?",
+          "answer": "Não. O art. 2º determina que o Legislativo, o Executivo e o Judiciário são independentes e harmônicos entre si, sem relação de hierarquia ou subordinação."
+        },
+        {
+          "question": "Um Poder pode exercer funções que tipicamente pertencem a outro?",
+          "answer": "Sim, de forma atípica, desde que expressamente previsto na Constituição (ex.: o Judiciário organiza seus próprios servidores; o Executivo edita medidas provisórias)."
+        }
+      ]
+    },
+    "3": {
+      "summary": "O art. 3º estabelece os 4 objetivos fundamentais da República Federativa do Brasil, caracterizados por verbos de ação no infinitivo (CON-GA-ER-PRO).",
+      "points": [
+        {
+          "title": "4 Objetivos (CON-GA-ER-PRO)",
+          "text": "I - construir sociedade livre, justa e solidária; II - garantir o desenvolvimento nacional; III - erradicar a pobreza e a marginalização e reduzir desigualdades sociais e regionais; IV - promover o bem de todos, sem preconceitos."
+        },
+        {
+          "title": "Natureza Programática",
+          "text": "São metas permanentes que orientam políticas públicas, interpretação de normas e atuação do legislador e do administrador."
+        },
+        {
+          "title": "Pegadinha de Prova",
+          "text": "Erradicar é apenas a pobreza e a marginalização; as desigualdades sociais e regionais o texto constitucional determina REDUZIR (não erradicar)."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Políticas de redução de desigualdades regionais",
+          "scenario": "A União concede incentivos fiscais diferenciados para atrair indústrias para regiões menos desenvolvidas.",
+          "application": "A medida busca concretizar o objetivo do art. 3º, III de reduzir as desigualdades regionais e promover o desenvolvimento nacional."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Qual é a diferença gramatical rápida para identificar os objetivos do art. 3º na prova?",
+          "answer": "Todos os incisos do art. 3º começam com verbos no infinitivo (construir, garantir, erradicar/reduzir, promover), ao contrário dos fundamentos do art. 1º (substantivos)."
+        },
+        {
+          "question": "O art. 3º determina a erradicação das desigualdades sociais e regionais?",
+          "answer": "Cuidado com a letra da lei: o art. 3º, III fala em erradicar a pobreza e a marginalização, e REDUZIR as desigualdades sociais e regionais."
+        }
+      ]
+    },
+    "4": {
+      "summary": "O art. 4º fixa os 10 princípios que regem o Brasil nas relações internacionais e prevê, no parágrafo único, a busca pela integração latino-americana.",
+      "points": [
+        {
+          "title": "Princípios Fundamentais Externos",
+          "text": "Independência nacional; prevalência dos direitos humanos; autodeterminação dos povos; não-intervenção; igualdade entre os Estados."
+        },
+        {
+          "title": "Paz, Cooperação e Repúdio",
+          "text": "Defesa da paz; solução pacífica dos conflitos; repúdio ao terrorismo e ao racismo; cooperação entre os povos para o progresso da humanidade; concessão de asilo político."
+        },
+        {
+          "title": "Pegadinha de Prova",
+          "text": "A integração do parágrafo único refere-se apenas aos povos da América Latina (âmbito econômico, político, social e cultural), e não a qualquer bloco continental."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Concessão de asilo político",
+          "scenario": "Um cidadão estrangeiro sofre perseguição por convicções políticas em seu país e solicita proteção ao Estado brasileiro.",
+          "application": "O Brasil pode conceder asilo político com fundamento no art. 4º, X, tratando-se de ato de soberania do Chefe de Estado."
+        }
+      ],
+      "questions": [
+        {
+          "question": "O Brasil é obrigado a conceder asilo político a qualquer estrangeiro que o solicite?",
+          "answer": "Não. Embora a concessão de asilo político seja princípio constitucional (art. 4º, X), sua concessão é ato discricionário e soberano do Estado brasileiro."
+        },
+        {
+          "question": "Quais condutas sofrem expressamente 'repúdio' no art. 4º, VIII?",
+          "answer": "O terrorismo e o racismo."
         }
       ]
     },
     "5": {
-      "summary": "O art. 5º consagra o princípio da igualdade (formal e material) e os direitos fundamentais individuais e coletivos aplicáveis a brasileiros e estrangeiros residentes.",
+      "summary": "O art. 5º consagra o princípio da igualdade e os direitos e garantias fundamentais individuais e coletivos aplicáveis a brasileiros e estrangeiros.",
       "points": [
         {
-          "title": "Regra Geral",
-          "text": "Todos são iguais perante a lei, garantindo-se inviolabilidade do direito à vida, liberdade, igualdade, segurança e propriedade."
+          "title": "Regra Geral e Destinatários",
+          "text": "Todos são iguais perante a lei, garantindo-se inviolabilidade do direito à vida, à liberdade, à igualdade, à segurança e à propriedade. O STF estende direitos individuais também a estrangeiros em trânsito e pessoas jurídicas no que couber."
         },
         {
-          "title": "Legalidade (Inciso II)",
-          "text": "Ninguém será obrigado a fazer ou deixar de fazer alguma coisa senão em virtude de lei (legalidade ampla para o particular)."
+          "title": "Legalidade e Inviolabilidades Clássicas",
+          "text": "Legalidade ampla ao particular (inc. II); proibição de tortura (inc. III); livre manifestação sem anonimato (inc. IV); inviolabilidade de domicílio com exceções restritas (inc. XI); devido processo legal e ampla defesa (inc. LIV e LV)."
         },
         {
-          "title": "Pegadinha de Prova",
-          "text": "Embora o caput cite 'estrangeiros residentes no País', o STF estende os direitos fundamentais também a estrangeiros em trânsito no território nacional."
+          "title": "Remédios Constitucionais",
+          "text": "Habeas corpus (locomoção), mandado de segurança (direito líquido e certo), mandado de injunção (omissão normativa), habeas data (informações pessoais) e ação popular (patrimônio público — exclusiva de cidadão)."
         }
       ],
       "examples": [
         {
           "title": "Liberdade de manifestação x anonimato",
           "scenario": "Uma página apócrifa publica acusações graves sem identificação de autoria.",
-          "application": "O art. 5º, IV assegura a livre manifestação do pensamento, mas veda o anonimato, permitindo responsabilização posterior."
+          "application": "O art. 5º, IV assegura a livre manifestação do pensamento, mas veda o anonimato, permitindo responsabilização civil e penal posterior."
+        },
+        {
+          "title": "Inviolabilidade de domicílio à noite",
+          "scenario": "Agentes desejam entrar em residência às 23h apenas munidos de mandado judicial de busca e apreensão.",
+          "application": "Pelo art. 5º, XI, a determinação judicial só permite o ingresso na casa durante o DIA; à noite, o ingresso sem consentimento só cabe em flagrante delito, desastre ou para prestar socorro."
         }
       ],
       "questions": [
         {
           "question": "Estrangeiro em viagem turística pelo Brasil pode invocar direitos do art. 5º, como habeas corpus?",
           "answer": "Sim. Apesar da redação literal 'residentes no País', a jurisprudência do STF estende os direitos fundamentais individuais a qualquer pessoa sob jurisdição brasileira."
+        },
+        {
+          "question": "Em quais hipóteses é permitido entrar na casa de alguém contra a sua vontade durante a noite?",
+          "answer": "Apenas em caso de flagrante delito, desastre ou para prestar socorro. Por ordem judicial, o ingresso só pode ocorrer durante o dia (art. 5º, XI)."
+        }
+      ]
+    },
+    "6": {
+      "summary": "O art. 6º enumera os direitos sociais fundamentais e assegura, em seu parágrafo único, o direito à renda básica familiar para brasileiros em vulnerabilidade social.",
+      "points": [
+        {
+          "title": "Rol dos Direitos Sociais (Caput)",
+          "text": "Educação, saúde, alimentação, trabalho, moradia, transporte, lazer, segurança, previdência social, proteção à maternidade e à infância e assistência aos desamparados."
+        },
+        {
+          "title": "Renda Básica Familiar (Parágrafo único)",
+          "text": "Incluído pela EC 114/2021, garante a todo brasileiro em situação de vulnerabilidade social uma renda básica familiar em programa permanente de transferência de renda."
+        },
+        {
+          "title": "Pegadinha de Prova",
+          "text": "Alimentação (EC 64/2010), moradia (EC 26/2000) e transporte (EC 90/2015) já integram o art. 6º por emendas constitucionais. Além disso, esse rol não é taxativo."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Transporte e moradia como direitos sociais",
+          "scenario": "Um município discute a implementação de tarifa social de transporte público e programa habitacional para famílias de baixa renda.",
+          "application": "Ambas as políticas dão concretude a direitos sociais expressamente previstos no caput do art. 6º (transporte e moradia)."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Transporte, moradia e alimentação estão expressamente listados no caput do art. 6º?",
+          "answer": "Sim. Todos os três foram incorporados ao caput do art. 6º por emendas constitucionais (EC 26/2000, EC 64/2010 e EC 90/2015)."
+        },
+        {
+          "question": "O que prevê o parágrafo único do art. 6º?",
+          "answer": "Que todo brasileiro em situação de vulnerabilidade social tem direito a uma renda básica familiar, garantida pelo poder público em programa permanente de transferência de renda."
+        }
+      ]
+    },
+    "7": {
+      "summary": "O art. 7º elenca os direitos constitucionais básicos dos trabalhadores urbanos e rurais, incluindo jornada, repouso semanal, férias, 13º salário, FGTS e licenças.",
+      "points": [
+        {
+          "title": "Salário e Remuneração",
+          "text": "Salário mínimo nacionalmente unificado (vedada vinculação para qualquer fim); irredutibilidade salvo convenção ou acordo coletivo; 13º salário integral; hora extra no mínimo 50% superior à normal; férias com pelo menos 1/3 a mais."
+        },
+        {
+          "title": "Jornada e Repouso (Texto Vigente)",
+          "text": "Duração normal não superior a 8 horas diárias e 40 horas semanais (EC 141/2026), facultada compensação/redução por norma coletiva; turno ininterrupto de 6 horas salvo negociação coletiva; repouso semanal remunerado de 2 dias, um deles preferencialmente aos domingos (EC 141/2026)."
+        },
+        {
+          "title": "Pegadinha de Prova (Prescrição — Inc. XXIX)",
+          "text": "O prazo prescricional trabalhista é de 5 anos para trabalhadores urbanos e rurais, até o limite de 2 anos após a extinção do contrato de trabalho."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Redução salarial por acordo coletivo",
+          "scenario": "Em crise financeira, empresa e sindicato celebram acordo coletivo reduzindo temporariamente a jornada e o salário proporcionalmente.",
+          "application": "O art. 7º, VI e XIII permite excepcionalmente a redução salarial e a compensação/redução de jornada mediante convenção ou acordo coletivo."
+        }
+      ],
+      "questions": [
+        {
+          "question": "É possível reduzir o salário de um trabalhador por contrato individual escrito?",
+          "answer": "Não. O art. 7º, VI garante a irredutibilidade do salário, salvo o disposto em convenção ou acordo coletivo de trabalho (negociação coletiva sindical)."
+        },
+        {
+          "question": "Qual o prazo de prescrição para cobrar créditos trabalhistas segundo o art. 7º, XXIX?",
+          "answer": "Cinco anos para os trabalhadores urbanos e rurais, até o limite de dois anos após a extinção do contrato de trabalho."
+        }
+      ]
+    },
+    "12": {
+      "summary": "O art. 12 trata da nacionalidade brasileira (natos e naturalizados), dos cargos privativos de brasileiro nato e das hipóteses de perda da nacionalidade após a EC 131/2023.",
+      "points": [
+        {
+          "title": "Brasileiro Nato (Critérios Ius Solis e Ius Sanguinis)",
+          "text": "Nascido no Brasil (salvo pais estrangeiros a serviço de seu país); nascido no exterior de pai/mãe brasileiro a serviço do Brasil; ou nascido no exterior de pai/mãe brasileiro, se registrado em repartição competente OU se vier residir no Brasil e optar após a maioridade."
+        },
+        {
+          "title": "Cargos Privativos de Nato (§ 3º — MP3.COM)",
+          "text": "Presidente e Vice-Presidente da República; Presidente da Câmara dos Deputados; Presidente do Senado Federal; Ministro do STF; carreira diplomática; oficial das Forças Armadas; Ministro de Estado da Defesa."
+        },
+        {
+          "title": "Perda de Nacionalidade após a EC 131/2023 (§§ 4º e 5º)",
+          "text": "A aquisição voluntária de outra nacionalidade NÃO gera mais perda automática. Hoje só perde quem tiver naturalização cancelada judicialmente (fraude ou atentado à ordem constitucional) OU pedir expressamente a perda (salvo se gerar apatridia), podendo readquirir a originária."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Obtenção de dupla cidadania por escolha",
+          "scenario": "Brasileiro nato adquire espontaneamente cidadania americana ou europeia por naturalização.",
+          "application": "Com a redação da EC 131/2023 ao art. 12, § 4º, ele mantém normalmente a nacionalidade brasileira, salvo se protocolar pedido expresso de perda/renúncia."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Filho de diplomatas franceses a serviço da França que nasce em Brasília é brasileiro nato?",
+          "answer": "Não. O art. 12, I, 'a' excetua os nascidos no Brasil cujos pais estrangeiros estejam a serviço de seu país de origem."
+        },
+        {
+          "question": "O cargo de Senador ou Deputado Federal comum é privativo de brasileiro nato?",
+          "answer": "Não. Apenas os cargos de Presidente da Câmara dos Deputados e Presidente do Senado Federal são privativos de brasileiro nato (art. 12, § 3º, II e III)."
+        }
+      ]
+    },
+    "14": {
+      "summary": "O art. 14 disciplina os direitos políticos, as formas de democracia direta, a obrigatoriedade ou facultatividade do voto e as condições de elegibilidade e inelegibilidade.",
+      "points": [
+        {
+          "title": "Voto Obrigatório, Facultativo e Proibido",
+          "text": "Obrigatório: maiores de 18 até 70 anos. Facultativo: analfabetos, maiores de 70 anos e maiores de 16 e menores de 18 anos. Inalistáveis (não votam): estrangeiros e conscritos durante o serviço militar obrigatório."
+        },
+        {
+          "title": "Condições de Elegibilidade (Idades Mínimas)",
+          "text": "35 anos: Presidente, Vice e Senador. 30 anos: Governador e Vice. 21 anos: Deputado Federal, Estadual/Distrital, Prefeito, Vice-Prefeito e juiz de paz. 18 anos: Vereador."
+        },
+        {
+          "title": "Pegadinha de Prova (Analfabeto e Inelegibilidade Reflexa)",
+          "text": "Analfabetos podem votar (facultativo), mas são INELEGÍVEIS (§ 4º). Ação de impugnação de mandato eletivo deve ser proposta em até 15 dias da diplomação (§ 10)."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Idade mínima aferida na posse x eleição",
+          "scenario": "Jovem com 17 anos completa 18 anos entre a eleição municipal e a data da posse para Vereador.",
+          "application": "Segundo a jurisprudência eleitoral e o art. 14, § 3º, VI, 'd' (interpretado com a Lei das Eleições), a idade mínima de 18 anos para Vereador é aferida na data da posse (nos demais cargos também na posse, salvo exceções legais)."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Qual é a diferença entre inalistáveis e inelegíveis?",
+          "answer": "Inalistáveis não têm capacidade eleitoral ativa nem passiva (não votam nem são votados: estrangeiros e conscritos). Inelegíveis votam, mas não podem ser votados (ex.: analfabetos)."
+        },
+        {
+          "question": "Qual é o prazo constitucional para propor ação de impugnação de mandato eletivo?",
+          "answer": "15 dias contados da diplomação, instruída com provas de abuso do poder econômico, corrupção ou fraude, tramitando em segredo de justiça (art. 14, §§ 10 e 11)."
+        }
+      ]
+    },
+    "18": {
+      "summary": "O art. 18 define a organização político-administrativa da Federação brasileira e os requisitos para criação, incorporação, subdivisão ou desmembramento de Estados e Municípios.",
+      "points": [
+        {
+          "title": "Entes Federativos Autônomos",
+          "text": "União, Estados, Distrito Federal e Municípios são todos autônomos (auto-organização, autogoverno e autoadministração). Territórios Federais NÃO são entes autônomos: integram a União."
+        },
+        {
+          "title": "Alteração Territorial de Estados (§ 3º)",
+          "text": "Exige dois passos: 1) aprovação da população diretamente interessada via plebiscito; e 2) aprovação pelo Congresso Nacional por meio de lei complementar."
+        },
+        {
+          "title": "Alteração Territorial de Municípios (§ 4º)",
+          "text": "Exige: 1) período determinado por Lei Complementar Federal; 2) Estudo de Viabilidade Municipal; 3) plebiscito às populações envolvidas; e 4) lei estadual."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Criação de um novo Município sem lei complementar federal",
+          "scenario": "Assembleia Legislativa estadual aprova lei criando um novo Município após plebiscito local, mas ainda não existe a Lei Complementar Federal fixando o período.",
+          "application": "A criação é inconstitucional por violar o art. 18, § 4º, cuja eficácia limitada depende da prévia edição da Lei Complementar Federal."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Os Territórios Federais têm autonomia política semelhante à dos Estados e Municípios?",
+          "answer": "Não. Pelo art. 18, § 2º, os Territórios Federais integram a União (são autarquias territoriais federais), não possuindo autonomia federativa."
+        },
+        {
+          "question": "A criação de um novo Estado depende de lei ordinária ou lei complementar?",
+          "answer": "Depende de lei complementar do Congresso Nacional, após aprovação da população diretamente interessada mediante plebiscito (art. 18, § 3º)."
+        }
+      ]
+    },
+    "37": {
+      "summary": "O art. 37 fixa os princípios da Administração Pública direta e indireta (LIMPE) e as regras centrais sobre concursos, cargos, teto remuneratório e responsabilidade estatal.",
+      "points": [
+        {
+          "title": "5 Princípios Expressos (LIMPE)",
+          "text": "Legalidade, Impessoalidade, Moralidade, Publicidade e Eficiência (incluído pela EC 19/1998) aplicam-se a todos os Poderes da União, Estados, DF e Municípios."
+        },
+        {
+          "title": "Concurso, Funções de Confiança e Cargos em Comissão",
+          "text": "Validade do concurso: até 2 anos, prorrogável uma vez por igual período (ex.: 1+1 ou 2+2). Função de confiança é exclusiva de servidor efetivo; cargo em comissão é de livre nomeação/exoneração, ambos restritos a direção, chefia e assessoramento."
+        },
+        {
+          "title": "Responsabilidade Civil Objetiva (§ 6º)",
+          "text": "Pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos respondem pelos danos que seus agentes causarem a terceiros, assegurado direito de regresso nos casos de dolo ou culpa."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Prorrogação de concurso público",
+          "scenario": "Um edital fixa validade inicial de 1 ano para o concurso público e a Administração decide prorrogar.",
+          "application": "Pelo art. 37, III, a prorrogação deve ser por igual período (ou seja, +1 ano, totalizando 2 anos), e não para 2 anos."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Uma função de confiança pode ser ocupada por pessoa sem vínculo efetivo com a Administração?",
+          "answer": "Não. Pelo art. 37, V, as funções de confiança são exercidas EXCLUSIVAMENTE por servidores ocupantes de cargo efetivo."
+        },
+        {
+          "question": "Na responsabilidade civil do Estado (§ 6º), a vítima precisa provar culpa do servidor público?",
+          "answer": "Não. A responsabilidade do Estado (e das prestadoras de serviço público) é objetiva, bastando conduta, dano e nexo causal. Dolo ou culpa só são apurados na ação regressiva contra o agente."
+        }
+      ]
+    },
+    "60": {
+      "summary": "O art. 60 define o procedimento solene de alteração da Constituição por Emenda Constitucional (PEC), suas limitações circunstanciais, formais e as cláusulas pétreas.",
+      "points": [
+        {
+          "title": "Iniciativa e Quórum de Aprovação",
+          "text": "Proposta por: 1/3 da Câmara OU do Senado; Presidente da República; ou mais da metade das Assembleias Legislativas (maioria relativa em cada). Aprovação: 2 turnos em cada Casa, por 3/5 dos membros; promulgação pelas Mesas da Câmara e do Senado (sem sanção ou veto presidencial)."
+        },
+        {
+          "title": "Limitações Circunstanciais (§ 1º)",
+          "text": "Não pode haver emenda à Constituição na vigência de intervenção federal, estado de defesa ou estado de sítio."
+        },
+        {
+          "title": "Cláusulas Pétreas (§ 4º) e Irrepetibilidade (§ 5º)",
+          "text": "Não cabe PEC tendente a abolir: forma federativa de Estado; voto direto, secreto, universal e periódico; separação dos Poderes; direitos e garantias individuais. PEC rejeitada ou prejudicada não pode ser reapresentada na mesma sessão legislativa."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ausência de sanção presidencial em PEC",
+          "scenario": "Uma Proposta de Emenda à Constituição é aprovada em dois turnos por 3/5 na Câmara e no Senado e enviada ao Presidente da República para sanção.",
+          "application": "O procedimento está errado: pelo art. 60, § 3º, a Emenda Constitucional é promulgada diretamente pelas Mesas da Câmara e do Senado, sem participação (sanção ou veto) do Presidente."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Qual o quórum e quantos turnos são exigidos para aprovar uma Emenda Constitucional?",
+          "answer": "Dois turnos em cada Casa do Congresso Nacional (Câmara e Senado), exigindo-se aprovação de três quintos (3/5) dos votos dos respectivos membros em todos eles."
+        },
+        {
+          "question": "O voto obrigatório é cláusula pétrea prevista no art. 60, § 4º, II?",
+          "answer": "Pegadinha clássica: o art. 60, § 4º, II protege o voto direto, secreto, universal e periódico — a obrigatoriedade do voto NÃO está listada como cláusula pétrea."
         }
       ]
     }
